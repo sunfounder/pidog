@@ -15,7 +15,7 @@
 9. Ululato
 ===============
 
-PiDog non è solo un cucciolo adorabile, ma anche un cane possente. Vieni a sentirlo ululare!
+Questo esempio dimostra la riproduzione audio sincronizzata e il movimento robotico programmabile implementando un comportamento di ululato predefinito.
 
 .. image:: img/py_9.gif
 

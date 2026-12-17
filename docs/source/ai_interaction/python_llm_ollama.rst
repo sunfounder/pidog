@@ -12,8 +12,8 @@
 
     👉 Sei pronto a esplorare e creare con noi? Clicca su [|link_sf_facebook|] e unisciti oggi stesso!
 
-17. Conversazione Testuale con Ollama
-=====================================
+17. Interazione Testuale con un LLM Locale tramite Ollama
+=============================================================
 
 In questa lezione imparerai a utilizzare **Ollama**, uno strumento per eseguire localmente modelli linguistici e visivi di grandi dimensioni.  
 Ti mostreremo come installare Ollama, scaricare un modello e collegare Pidog ad esso.
@@ -24,6 +24,15 @@ Prima di Iniziare
 Assicurati di aver completato:
 
 * :ref:`install_all_modules` — Installa i moduli ``robot-hat``, ``vilib``, ``Pidog``, quindi esegui lo script ``i2samp.sh``.
+
+Requisiti per lo Sviluppo di IA Locale
+--------------------------------------
+
+Le applicazioni LLM locali richiedono hardware di calcolo compatibile, memoria e spazio di archiviazione sufficienti, un ambiente di runtime AI installato e un modello linguistico compatibile.
+
+Gli utenti devono configurare l'ambiente AI locale e scaricare il modello richiesto prima di eseguire l'applicazione corrispondente.
+
+La compatibilità dei modelli, la velocità di inferenza e la qualità delle risposte dipendono dal modello di Raspberry Pi, dalle risorse di sistema disponibili e dal modello linguistico scelto.
 
 .. _download_ollama:
 

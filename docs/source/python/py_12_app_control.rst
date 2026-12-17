@@ -12,10 +12,10 @@
 
     👉 Sei pronto a esplorare e creare con noi? Clicca su [|link_sf_facebook|] e unisciti oggi stesso!
 
-12. Controlla PiDog con l'APP
-================================
+12. Controlla PiDog con l'App
+==============================
 
-In questo esempio, utilizzeremo l'app SunFounder Controller per controllare PiDog.
+In questa lezione imparerai a usare la **SunFounder Controller App** per controllare PiDog da remoto tramite un'interfaccia di controllo personalizzata.
 
 .. raw:: html
 

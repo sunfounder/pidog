@@ -51,7 +51,7 @@ Puoi richiamare la funzione seguente per far eseguire queste azioni direttamente
 
 **Ecco un esempio di utilizzo:**
 
-1. Esegui dieci flessioni, poi siediti a terra e fai il carino.
+1. Esegui dieci cicli di movimento di flessioni, passa alla posizione seduta ed esegui una sequenza di movimenti espressivi predefinita.
 
 .. code-block:: python
 
@@ -66,7 +66,7 @@ Puoi richiamare la funzione seguente per far eseguire queste azioni direttamente
         my_dog.do_action("push_up", step_count=10, speed=60)
         my_dog.wait_all_done()
         
-        # fare il carino
+        # Esegui una sequenza di movimenti espressivi
         my_dog.do_action("sit", speed=60)
         my_dog.do_action("wag_tail", step_count=100,speed=90)
         my_dog.do_action("tilting_head", step_count=5, speed=20)

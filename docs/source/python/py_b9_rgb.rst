@@ -15,7 +15,7 @@
 9. Striscia RGB di PiDog
 ============================
 
-PiDog è dotato di una striscia RGB sul petto, che utilizza per esprimere diverse emozioni.
+PiDog è dotato di una striscia RGB sul petto, che può utilizzare per simulare comportamenti espressivi.
 
 È possibile controllarla utilizzando la seguente funzione:
 

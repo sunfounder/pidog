@@ -15,7 +15,7 @@
 4. Risposta
 ==============
 
-In questo progetto, PiDog interagirà con te in modo divertente.
+In questo progetto, PiDog elabora gli input del sensore a ultrasuoni e dei sensori touch ed esegue risposte robotiche programmabili.
 
 Se allunghi la mano e tocchi la testa di PiDog dal davanti, abbaiarà in modo vigile.
 
@@ -24,7 +24,7 @@ Se allunghi la mano e tocchi la testa di PiDog dal davanti, abbaiarà in modo vi
     :width: 430
 
 
-Ma se lo accarezzi da dietro, apprezzerà molto la tua attenzione.
+Quando il sensore touch viene attivato dalla parte posteriore della testa, PiDog esegue una risposta di movimento predefinita. Questo esempio dimostra l'elaborazione dell'input del sensore touch e il controllo robotico guidato da eventi.
 
 .. raw:: html
 

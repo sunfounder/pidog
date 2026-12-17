@@ -15,7 +15,7 @@
 6. Essere Sollevato
 ========================
 
-Prova a sollevare il tuo PiDog da terra: PiDog avrà la sensazione di poter volare e si esibirà in una posa da supereroe.
+Solleva PiDog da terra. Quando l'IMU a 6 gradi di libertà rileva uno stato di assenza di peso, PiDog esegue una sequenza di pose predefinita con output audio.
 
 .. image:: img/py_6.gif
 
@@ -31,7 +31,7 @@ Prova a sollevare il tuo PiDog da terra: PiDog avrà la sensazione di poter vola
     sudo python3 6_be_picked_up.py
 
 Dopo aver avviato il programma, il modulo IMU a 6 DOF calcolerà costantemente l'accelerazione nella direzione verticale.
-Se il calcolo rileva che PiDog è in uno stato di assenza di peso, PiDog assumerà una posa da supereroe ed emetterà un grido di gioia.
+Se il calcolo rileva che PiDog è in uno stato di assenza di peso, PiDog esegue la sequenza di pose predefinita e riproduce l'audio associato.
 In caso contrario, PiDog resterà in posizione eretta a terra.
 
 

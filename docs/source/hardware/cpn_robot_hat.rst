@@ -30,7 +30,7 @@ oltre a un chip driver per motori, un modulo audio I2S e un altoparlante mono.
 Dispone inoltre dei GPIO derivati direttamente dal Raspberry Pi.
 
 Include anche un altoparlante, 
-che può essere utilizzato per riprodurre musica di sottofondo, effetti sonori e implementare funzioni TTS, rendendo il progetto più interessante.
+che può essere utilizzato per riprodurre musica di sottofondo ed effetti sonori e per implementare funzioni TTS.
 
 Supporta un ingresso di alimentazione da 7 a 12V, con 2 indicatori di batteria, 1 indicatore di carica e 1 indicatore di alimentazione. 
 La scheda è inoltre dotata di un LED utilizzabile dall’utente e di un pulsante per testare rapidamente alcuni effetti.

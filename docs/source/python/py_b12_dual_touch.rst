@@ -12,10 +12,10 @@
 
     👉 Pronto a esplorare e creare con noi? Clicca su [|link_sf_facebook|] e unisciti oggi stesso!
 
-12. Accarezza la Testa del PiDog
-======================================
+12. Input del Sensore Touch Doppio
+==================================
 
-Il modulo touch presente sulla testa di PiDog può rilevare come lo tocchi. Puoi utilizzare le seguenti funzioni per interagire con esso.
+Il sensore touch sulla testa di PiDog rileva la posizione e la direzione del tocco. Usa la seguente funzione per leggerne lo stato.
 
 .. code-block:: python
 

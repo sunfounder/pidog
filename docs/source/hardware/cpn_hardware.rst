@@ -12,17 +12,20 @@
 
     👉 Sei pronto a esplorare e creare con noi? Clicca su [|link_sf_facebook|] e unisciti oggi stesso!
 
-Hardware
-===========
+Architettura Hardware e Specifiche Tecniche
+====================================================
 
 Quando scrivi il codice, potresti avere bisogno di capire come funziona ogni modulo o il ruolo di ciascun pin. In tal caso, consulta questo capitolo.
 
 In questa sezione troverai una descrizione delle funzioni di ciascun modulo, dei parametri tecnici e dei principi di funzionamento.
 
+PiDog utilizza servi digitali **SF006PRO**. Vedi :ref:`cpn_sf006pro_servo` per la descrizione e i parametri del servo, e :download:`SF006PRO Servo Datasheet <files/sf006pro-datasheet.pdf>` per la specifica completa del produttore.
+
 .. toctree::
     :maxdepth: 1
 
     cpn_robot_hat
+    ../_shared/component/cpn_servo_sf006pro
     ../_shared/component/cpn_camera_module
     cpn_sound_direction
     cpn_6dof_imu

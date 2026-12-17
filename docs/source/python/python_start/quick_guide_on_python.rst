@@ -14,8 +14,8 @@
 
 .. _quick_guide_python:
 
-1. Guida Rapida a Python
-=============================
+1. Ambiente di Sviluppo Raspberry Pi e Python
+==============================================
 
 Questa sezione è dedicata a insegnarti come installare il sistema operativo Raspberry Pi OS, configurare il Wi-Fi per Raspberry Pi e accedere da remoto al Raspberry Pi per eseguire il codice corrispondente.
 

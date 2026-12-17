@@ -12,8 +12,8 @@
 
     👉 Pronto a esplorare e creare con noi? Clicca su [|link_sf_facebook|] e unisciti oggi stesso!
 
-4. Programmazione Semplificata
-=================================
+4. Fondamenti di Programmazione Robotica
+========================================
 
 In questa sezione esploreremo le varie funzioni, suddividendole per argomenti per una comprensione più approfondita.  
 Ogni sottoargomento è dedicato a una funzione specifica, rendendo più facile comprenderne il funzionamento e implementarle.  

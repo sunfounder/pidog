@@ -15,7 +15,7 @@
 11. Controlla PiDog con la Tastiera
 ===================================
 
-In questo esempio, utilizzeremo la tastiera per controllare PiDog. È possibile premere i tasti nel terminale per farlo muovere.
+In questo esempio, utilizzeremo la tastiera per controllare PiDog. È possibile premere i seguenti tasti nel terminale per eseguire le azioni corrispondenti.
 
 .. list-table:: 
     :widths: 25 50 25 50 25 50
