@@ -15,7 +15,7 @@
 9. Aullido
 ==========
 
-¡PiDog no es solo un adorable perrito, sino también un imponente guardián! ¡Ven a escucharlo aullar!
+Este ejemplo demuestra la reproducción de audio sincronizada y el movimiento robótico programable mediante la implementación de un comportamiento de aullido predefinido.
 
 .. image:: img/py_9.gif
 

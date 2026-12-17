@@ -12,8 +12,8 @@
 
     👉 ¿Listo para explorar y crear con nosotros? ¡Haz clic en [|link_sf_facebook|] y únete hoy mismo!
 
-2. Calibración de PiDog
-=============================
+2. Calibración de Servos y Configuración del Sistema de Movimiento
+====================================================================
 
 **Introducción**
 

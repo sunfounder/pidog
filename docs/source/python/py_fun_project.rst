@@ -12,11 +12,10 @@
 
     👉 ¿Listo para explorar y crear con nosotros? ¡Haz clic en [|link_sf_facebook|] y únete hoy mismo!
 
-3. Proyectos Divertidos con Python
-=======================================
+3. Proyectos de Desarrollo Robótico en Python
+===============================================
 
-Aquí exploramos una variedad de proyectos emocionantes que muestran la versatilidad y las capacidades de PiDog. 
-Desde lo básico, como establecer una rutina de despertar en :ref:`py_wake_up`, hasta la dinámica avanzada de rastreo de pelotas en :ref:`py_ball_track`, cada proyecto te brinda una perspectiva única del mundo de la programación en Python para robótica. Ya sea que quieras que tu PiDog patrulle un área, responda a comandos, haga flexiones o incluso aúlle a la orden, encontrarás un proyecto adaptado a tus intereses. Además, para quienes deseen ampliar las capacidades de su PiDog a interfaces informáticas, también disponemos de tutoriales para el control por teclado y aplicaciones. ¡Sumérgete y emprende un viaje de descubrimiento y diversión con estos proyectos prácticos de Python para tu PiDog!
+Estos proyectos prácticos de Python demuestran el control de movimiento robótico, la integración de sensores, la visión por computadora y el control remoto. Los usuarios pueden modificar los programas de ejemplo para desarrollar y probar sus propias aplicaciones de robótica.
 
 .. toctree::
     :maxdepth: 2

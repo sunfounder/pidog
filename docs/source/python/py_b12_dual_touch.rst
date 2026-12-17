@@ -12,10 +12,10 @@
 
     👉 ¿Listo para explorar y crear con nosotros? ¡Haz clic en [|link_sf_facebook|] y únete hoy mismo!
 
-12. Acariciar la Cabeza de PiDog
-=========================================
+12. Entrada de Doble Sensor Táctil
+====================================
 
-El interruptor táctil en la cabeza de PiDog puede detectar cómo lo tocas. Puedes usar las siguientes funciones para interactuar con él.
+El interruptor táctil en la cabeza de PiDog detecta la posición y la dirección del toque. Usa la siguiente función para leer su estado.
 
 .. code-block:: python
 
@@ -23,7 +23,7 @@ El interruptor táctil en la cabeza de PiDog puede detectar cómo lo tocas. Pued
 
 * Si tocas el módulo de izquierda a derecha (de frente hacia atrás en la orientación de PiDog), devolverá ``"LS"``.
 * Si lo tocas de derecha a izquierda, devolverá ``"RS"``.
-* Si solo se toca el lado izquierdo del módulo, devolverá ``"L"``.
+* Si se toca el lado izquierdo del módulo, devolverá ``"L"``.
 * Si solo se toca el lado derecho del módulo, devolverá ``"R"``.
 * Si no se toca el módulo, devolverá ``"N"``.
 

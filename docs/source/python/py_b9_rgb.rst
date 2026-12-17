@@ -15,7 +15,7 @@
 9. Tira RGB de PiDog
 =======================
 
-PiDog cuenta con una tira RGB en su pecho, la cual puede usar para expresar diferentes emociones.
+PiDog cuenta con una tira RGB en su pecho, la cual puede usar para simular comportamientos expresivos.
 
 Puedes controlarla usando la siguiente función.
 

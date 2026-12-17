@@ -21,6 +21,10 @@ Ahora exploraremos dos opciones más potentes: **Piper** (sin conexión, basado 
 * **Piper**: un motor TTS local que funciona sin conexión en Raspberry Pi.  
 * **OpenAI TTS**: un servicio en línea que ofrece voces muy naturales y humanas.  
 
+.. note::
+
+   Piper TTS se ejecuta en el dispositivo y requiere más CPU y memoria que espeak o pico2wave. En Raspberry Pi Zero / Zero 2W puede funcionar lento o fallar; en su lugar, usa EdgeTTS (en línea) o pico2wave / espeak (sin conexión). Consulta :ref:`faq_pi_zero_piper` y :ref:`faq_edge_tts`.
+
 Antes de Comenzar
 -------------------------
 

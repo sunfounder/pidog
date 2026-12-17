@@ -51,7 +51,7 @@ Puedes usar la siguiente función para hacer que PiDog realice estas acciones di
 
 **Aquí tienes un ejemplo de uso:**
 
-1. Realizar diez flexiones, luego sentarse en el suelo y hacer una pose adorable.
+1. Ejecutar diez ciclos de movimiento de flexiones, pasar a una postura de sentado y realizar una secuencia de movimiento expresiva predefinida.
 
 .. code-block:: python
 
@@ -66,7 +66,7 @@ Puedes usar la siguiente función para hacer que PiDog realice estas acciones di
         my_dog.do_action("push_up", step_count=10, speed=60)
         my_dog.wait_all_done()
         
-        # pose adorable
+        # Ejecutar secuencia de movimiento expresiva
         my_dog.do_action("sit", speed=60)
         my_dog.do_action("wag_tail", step_count=100,speed=90)
         my_dog.do_action("tilting_head", step_count=5, speed=20)

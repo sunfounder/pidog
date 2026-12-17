@@ -14,8 +14,8 @@
 
 .. _py_online_llm:
 
-18. Conexión a LLMs en Línea
-================================
+18. Integración de LLMs en Línea
+==================================
 
 En esta lección, aprenderás a conectar tu Pidog (o Raspberry Pi) a diferentes **Modelos de Lenguaje Extenso (LLMs)** en línea.  
 Cada proveedor requiere una clave API y ofrece distintos modelos entre los que puedes elegir.  
@@ -36,6 +36,22 @@ Antes de Comenzar
 Asegúrate de haber completado:
 
 * :ref:`install_all_modules` — Instalar los módulos ``robot-hat``, ``vilib``, ``pidog`` y luego ejecutar el script ``i2samp.sh``.
+
+Requisitos de los Servicios de IA de Terceros
+-----------------------------------------------
+
+La integración de LLMs en línea requiere que el usuario configure un servicio de IA de terceros compatible.
+
+Según el proveedor seleccionado, los usuarios pueden necesitar:
+
+* Registrar una cuenta de servicio de terceros.
+* Obtener y configurar credenciales de API.
+* Seleccionar un modelo de IA compatible.
+* Instalar las dependencias de software necesarias.
+* Configurar la conectividad de red.
+* Ejecutar y probar la aplicación de Python correspondiente.
+
+Los usuarios deben cumplir con los términos de uso, los requisitos de edad, las políticas de privacidad y las restricciones de uso del proveedor de servicios aplicable.
 
 OpenAI
 ----------

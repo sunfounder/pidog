@@ -195,7 +195,7 @@ Q11: ¿Por qué no funciona mi cámara?
 
 * Asegúrate de que el cable de la cámara esté **firmemente insertado** en la interfaz CSI y que la pestaña negra esté bien asegurada.
 * **Apaga** la Raspberry Pi antes de conectar o desconectar la cámara para evitar daños.
-* Prueba la cámara con ``libcamera-hello`` o ``raspistill`` para verificar que haya salida de imagen.
+* Prueba la cámara con ``rpicam-hello`` para verificar que haya salida de imagen. En versiones anteriores de Raspberry Pi OS, usa ``libcamera-hello`` o ``raspistill`` en su lugar.
 * Vuelve a insertar el cable si está flojo o mal instalado.
 
 ----
@@ -339,5 +339,69 @@ Q19: ¿Cómo se alimenta PiDog?
 * Luz roja = cargando, apagada = completamente cargada.
 * Puedes alimentarlo mientras se carga.
 * Si el indicador no se enciende, cárgalo primero.
+
+----
+
+.. _faq_pi_zero_piper:
+
+Q20: ¿Por qué Piper TTS funciona lento o falla en Raspberry Pi Zero?
+----------------------------------------------------------------------
+
+Raspberry Pi Zero (especialmente Pi Zero 2W) tiene CPU y memoria limitadas. Piper TTS realiza inferencia de IA en el dispositivo, lo que puede provocar una síntesis de voz lenta, alta latencia o bloqueos del proceso en estos modelos.
+
+Para Raspberry Pi Zero / Zero 2W, usa en su lugar una de las siguientes opciones de TTS:
+
+* **EdgeTTS (en línea)**: voces naturales y soporte para más de 100 idiomas, incluidos coreano (ko-KR) y japonés (ja-JP). Requiere conexión a Internet. Consulta :ref:`faq_edge_tts`.
+* **pico2wave (sin conexión)**: instálalo con ``sudo apt install libttspico-utils``. Ligero y rápido, apto para Pi Zero.
+* **espeak (sin conexión)**: instálalo con ``sudo apt install espeak``. Admite varios idiomas; la voz es más mecánica, pero el uso de CPU y memoria es muy bajo.
+
+----
+
+.. _faq_edge_tts:
+
+Q21: ¿Cómo instalo y uso EdgeTTS?
+-----------------------------------
+
+EdgeTTS es un servicio de texto a voz en línea, por lo que el dispositivo debe estar conectado a Internet.
+
+1. Instala el paquete:
+
+   .. code-block:: bash
+
+      sudo pip3 install edge-tts --break-system-packages
+
+2. Lista las voces disponibles:
+
+   .. code-block:: bash
+
+      edge-tts --list-voices
+
+3. Genera un archivo de voz:
+
+   .. code-block:: bash
+
+      edge-tts --text "Hello, I am PiDog" --voice en-US-AriaNeural --write-media output.mp3
+
+   Reproduce el archivo generado con un reproductor multimedia como ``mpg123`` (``sudo apt install mpg123``):
+
+   .. code-block:: bash
+
+      mpg123 output.mp3
+
+**Usar EdgeTTS en Python**
+
+.. code-block:: python
+
+    import asyncio
+    import edge_tts
+
+    async def speak(text, voice="en-US-AriaNeural"):
+        communicate = edge_tts.Communicate(text, voice)
+        await communicate.save("output.mp3")
+        # Play output.mp3 with mpg123, ffplay, or another media player.
+
+    asyncio.run(speak("Hello, I am PiDog"))
+
+EdgeTTS admite idiomas como coreano (``ko-KR-SunHiNeural``), japonés (``ja-JP-NanamiNeural``), chino (``zh-CN-XiaoxiaoNeural``) e inglés (``en-US-AriaNeural``). La lista de voces puede cambiar; usa ``edge-tts --list-voices`` para confirmar los nombres actuales.
 
 ----

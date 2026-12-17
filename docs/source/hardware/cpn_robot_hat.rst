@@ -30,7 +30,7 @@ así como un chip controlador de motor, un módulo de audio I2S y un altavoz mon
 También dispone de los GPIO expuestos directamente de la propia Raspberry Pi.
 
 Además, incorpora un altavoz  
-que puede utilizarse para reproducir música de fondo, efectos de sonido e implementar funciones TTS, haciendo que tu proyecto sea más atractivo.
+que puede utilizarse para reproducir música de fondo y efectos de sonido e implementar funciones TTS.
 
 Admite una entrada de alimentación de 7-12V y cuenta con 2 indicadores de batería, 1 indicador de carga y 1 indicador de encendido.  
 La placa también incluye un LED disponible para el usuario y un botón que permite realizar pruebas rápidas de diversas funciones.

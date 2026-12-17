@@ -12,8 +12,8 @@
 
     👉 ¿Listo para explorar y crear con nosotros? ¡Haz clic en [|link_sf_facebook|] y únete hoy mismo!
 
-4. Programación Fácil
-=========================
+4. Fundamentos de Programación Robótica
+=========================================
 
 Aquí profundizamos en diversas funciones, desglosándolas para proporcionar una comprensión detallada. 
 Cada subtema está dedicado a una función específica, facilitando su comprensión e implementación. 

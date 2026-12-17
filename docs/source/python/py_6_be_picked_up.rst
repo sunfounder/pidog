@@ -15,7 +15,7 @@
 6. Ser levantado
 =====================
 
-Intenta levantar a tu PiDog del suelo, y se sentirá como si pudiera volar, adoptando una pose de superhéroe mientras celebra emocionado.
+Levanta a PiDog del suelo. Cuando el IMU de 6 DOF detecta un estado de ingravidez, PiDog ejecuta una secuencia de posturas predefinida con salida de audio.
 
 .. image:: img/py_6.gif
 
@@ -31,7 +31,7 @@ Intenta levantar a tu PiDog del suelo, y se sentirá como si pudiera volar, adop
     sudo python3 6_be_picked_up.py
 
 Después de ejecutar el programa, el módulo IMU de 6 DOF calculará continuamente la aceleración en la dirección vertical.
-Si se detecta un estado de ingravidez, PiDog adoptará una postura de superhéroe y celebrará.
+Si se detecta un estado de ingravidez, PiDog ejecuta la secuencia de posturas predefinida y reproduce el audio asociado.
 De lo contrario, se considerará que PiDog está en el suelo y se colocará en una postura de pie.
 
 

@@ -12,17 +12,20 @@
 
     👉 ¿Listo para explorar y crear con nosotros? Haz clic en [|link_sf_facebook|] y únete hoy mismo.
 
-Hardware
-==================
+Arquitectura de Hardware y Especificaciones Técnicas
+======================================================
 
 Cuando estés escribiendo código, es posible que necesites conocer cómo funciona cada módulo o el papel que desempeña cada pin; en ese caso, consulta este capítulo.
 
 En esta sección, encontrarás una descripción detallada de la función de cada módulo, sus parámetros técnicos y el principio de funcionamiento.
 
+PiDog utiliza servos digitales **SF006PRO**. Consulta :ref:`cpn_sf006pro_servo` para ver la descripción y los parámetros del servo, y :download:`Ficha técnica del servo SF006PRO <files/sf006pro-datasheet.pdf>` para la especificación completa del fabricante.
+
 .. toctree::
     :maxdepth: 1
 
     cpn_robot_hat
+    ../_shared/component/cpn_servo_sf006pro
     ../_shared/component/cpn_camera_module
     cpn_sound_direction
     cpn_6dof_imu

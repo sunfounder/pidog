@@ -15,14 +15,14 @@
 4. Respuesta
 ================
 
-En este proyecto, PiDog interactuará contigo de una manera divertida.
+En este proyecto, PiDog procesa las entradas del sensor ultrasónico de distancia y del sensor táctil, y ejecuta respuestas robóticas programables.
 
 Si extiendes la mano y tocas la cabeza de PiDog desde el frente, ladrará de manera vigilante.
 
 .. image:: img/py_4-2.gif
     :width: 430
 
-Pero si te acercas desde atrás y acaricias su cabeza, PiDog lo disfrutará mucho.
+Cuando el sensor táctil se activa desde la parte trasera de la cabeza, PiDog ejecuta una respuesta de movimiento predefinida. Este ejemplo demuestra el procesamiento de la entrada del sensor táctil y el control robótico basado en eventos.
 
 .. raw:: html
 

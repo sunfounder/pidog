@@ -12,10 +12,10 @@
 
     👉 ¿Listo para explorar y crear con nosotros? ¡Haz clic en [|link_sf_facebook|] y únete hoy mismo!
 
-12. Juega con PiDog usando la APP
-======================================
+12. Controla PiDog con la App
+===============================
 
-En este ejemplo, usaremos la aplicación **SunFounder Controller** para controlar a PiDog.
+En esta lección, aprenderás a usar la aplicación **SunFounder Controller** para controlar a PiDog de forma remota mediante una interfaz de control definida por el usuario.
 
 .. raw:: html
 
@@ -28,8 +28,8 @@ Primero necesitas descargar la APP en tu teléfono/tableta, luego conectarte a l
 
 .. _app_control:
 
-Controla a PiDog con la aplicación
-----------------------------------------
+Controla PiDog con la App
+---------------------------
 
 #. Instala `SunFounder Controller <https://docs.sunfounder.com/projects/sf-controller/en/latest/>`_ desde la **App Store (iOS)** o **Google Play (Android)**.
 
