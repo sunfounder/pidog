@@ -15,7 +15,7 @@
 12. アプリでPiDogを操作する
 =============================
 
-この例では、SunFounder Controller APPを使ってPiDogを操作します。
+このレッスンでは、**SunFounder Controller App** を使用して、ユーザー定義のコントロールインターフェースからPiDogを遠隔操作する方法を学びます。
 
 .. raw:: html
 

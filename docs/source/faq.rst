@@ -192,7 +192,7 @@ Q11: カメラが動作しないのはなぜですか？
 
 * カメラケーブルが **CSI インターフェースにしっかりと差し込まれ**、黒いロックタブが固定されていることを確認してください。
 * カメラの抜き差しは、Raspberry Pi の電源を **オフにしてから** 行ってください（破損防止）。
-* ``libcamera-hello`` または ``raspistill`` を使用してカメラが画像を出力するかテストしてください。
+* ``rpicam-hello`` を使用してカメラが画像を出力するかテストしてください。古い Raspberry Pi OS では、代わりに ``libcamera-hello`` または ``raspistill`` を使用してください。
 * ケーブルが緩んでいたり正しく接続されていない場合は、再度差し込み直してください。
 
 ----
@@ -336,5 +336,69 @@ Q19: PiDog はどのように電源を供給しますか？
 * 赤いランプ＝充電中、消灯＝充電完了です。
 * 充電しながら動作させることができます。
 * インジケータが点灯しない場合は、まず充電してください。
+
+----
+
+.. _faq_pi_zero_piper:
+
+Q20: Raspberry Pi Zero で Piper TTS が遅い、または失敗するのはなぜですか？
+-----------------------------------------------------------------------------
+
+Raspberry Pi Zero（特に Pi Zero 2W）は CPU とメモリが限られています。Piper TTS はデバイス上で AI 推論を実行するため、これらのモデルでは音声合成の遅延、高いレイテンシ、またはプロセスのクラッシュが発生することがあります。
+
+Raspberry Pi Zero / Zero 2W では、代わりに以下の TTS オプションのいずれかを使用してください：
+
+* **EdgeTTS（オンライン）**：自然な音声で、韓国語（ko-KR）や日本語（ja-JP）を含む 100 以上の言語に対応しています。インターネット接続が必要です。:ref:`faq_edge_tts` をご参照ください。
+* **pico2wave（オフライン）**：``sudo apt install libttspico-utils`` でインストールします。軽量で高速なため、Pi Zero に適しています。
+* **espeak（オフライン）**：``sudo apt install espeak`` でインストールします。複数の言語に対応しています。音声はより機械的ですが、CPU とメモリの使用量は非常に少ないです。
+
+----
+
+.. _faq_edge_tts:
+
+Q21: EdgeTTS のインストール方法と使い方
+------------------------------------------------------------------
+
+EdgeTTS はオンラインの音声合成サービスであるため、デバイスはインターネットに接続されている必要があります。
+
+1. パッケージをインストールします：
+
+   .. code-block:: bash
+
+      sudo pip3 install edge-tts --break-system-packages
+
+2. 利用可能な音声を一覧表示します：
+
+   .. code-block:: bash
+
+      edge-tts --list-voices
+
+3. 音声ファイルを生成します：
+
+   .. code-block:: bash
+
+      edge-tts --text "Hello, I am PiDog" --voice en-US-AriaNeural --write-media output.mp3
+
+   生成されたファイルは ``mpg123`` などのメディアプレーヤー（``sudo apt install mpg123`` でインストール）で再生します：
+
+   .. code-block:: bash
+
+      mpg123 output.mp3
+
+**Python で EdgeTTS を使用する**
+
+.. code-block:: python
+
+    import asyncio
+    import edge_tts
+
+    async def speak(text, voice="en-US-AriaNeural"):
+        communicate = edge_tts.Communicate(text, voice)
+        await communicate.save("output.mp3")
+        # Play output.mp3 with mpg123, ffplay, or another media player.
+
+    asyncio.run(speak("Hello, I am PiDog"))
+
+EdgeTTS は、韓国語（``ko-KR-SunHiNeural``）や日本語（``ja-JP-NanamiNeural``）、中国語（``zh-CN-XiaoxiaoNeural``）、英語（``en-US-AriaNeural``）などの言語に対応しています。音声の一覧は変更される場合があるため、``edge-tts --list-voices`` を使用して現在の名前を確認してください。
 
 ----

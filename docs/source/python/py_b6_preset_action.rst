@@ -51,7 +51,7 @@ PiDogのライブラリには、よく使われるアクションが予め記述
 
 **使用例を以下に示します**：
 
-1. 腕立て伏せを10回実行し、その後床に座ってかわいらしい態度をとる。
+1. 腕立て伏せの動作サイクルを10回実行し、座った姿勢に移行して、事前に定義された表現動作のシーケンスを実行します。
 
 
 .. code-block:: python
@@ -67,7 +67,7 @@ PiDogのライブラリには、よく使われるアクションが予め記述
         my_dog.do_action("push_up", step_count=10, speed=60)
         my_dog.wait_all_done()
         
-        # act cute
+        # Execute expressive motion sequence
         my_dog.do_action("sit", speed=60)
         my_dog.do_action("wag_tail", step_count=100,speed=90)
         my_dog.do_action("tilting_head", step_count=5, speed=20)

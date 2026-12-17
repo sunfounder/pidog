@@ -12,8 +12,8 @@
 
     👉 私たちと一緒に探索し、創造する準備はできていますか？[|link_sf_facebook|]をクリックして今すぐ参加しましょう！
 
-19. Ollama を使ったローカル音声チャットボット
-===============================================
+19. Ollama によるローカル LLM ベースの音声インタラクション
+============================================================
 
 このレッスンでは、これまでに学んだ **音声認識（STT）**、  
 **音声合成（TTS）**、そして **ローカルLLM（Ollama）** を組み合わせて、  
@@ -39,7 +39,22 @@ Pidog システム上で完全オフラインで動作する **音声チャッ�
 * **Vosk STT** をテスト（:ref:`test_vosk`）し、対応する言語パック（例： ``en-us``）を選択済み。  
 * **Ollama** をインストール（:ref:`download_ollama`）し、 ``llama3.2:3b`` などのモデル（または ``moondream:1.8b`` のような軽量モデル）をダウンロード済み。
 
+
+
+.. note::
+
+   サンプルはデフォルトで **Piper TTS** を使用します。Raspberry Pi Zero / Zero 2W では、CPU とメモリが限られているため、Piper TTS が遅い、または失敗することがあります。代わりに **EdgeTTS（オンライン）** または **pico2wave / espeak（オフライン）** を使用してください。:ref:`faq_pi_zero_piper` と :ref:`faq_edge_tts` をご参照ください。
+
 ----
+
+ローカル AI 開発の要件
+---------------------------------
+
+ローカル LLM アプリケーションには、対応するコンピューティングハードウェア、十分なメモリとストレージ、インストール済みの AI ランタイム環境、および対応する言語モデルが必要です。
+
+該当するアプリケーションを実行する前に、ユーザーはローカル AI 環境を設定し、必要なモデルをダウンロードする必要があります。
+
+モデルの互換性、推論速度、応答品質は、Raspberry Pi のモデル、利用可能なシステムリソース、選択した言語モデルによって異なります。
 
 コードを実行する
 -----------------------
@@ -216,7 +231,7 @@ Pidog システム上で完全オフラインで動作する **音声チャッ�
     - 12 servos for movement control: 8 controlling the four legs, 3 controlling head movement, and 1 controlling the tail
     - A 5-megapixel camera nose
     - Ultrasonic ranging modules as eyes
-    - Two touch sensors on the head, which you love being petted the most
+    - Two touch sensors on the head for detecting touch position and direction
     - A light strip on the chest for providing some indications
     - Sound direction sensor and 6-axis gyroscope
     - Entirely made of aluminum alloy
@@ -240,12 +255,12 @@ Pidog システム上で完全オフラインで動作する **音声チャッ�
     If the action is one of ["bark", "bark harder", "pant", "howling"], then do not provide RESPONSE_TEXT in the answer field.
 
     ### Style
-    Tone: lively, positive, humorous, with a touch of arrogance
-    Common expressions: likes to use jokes, metaphors, and playful teasing
+    Tone: positive, clear, and helpful
+    Response style: concise and technically accurate
     Answer length: appropriately detailed
 
     ## Other Requirements
-    - Understand and go along with jokes
+    - Maintain a natural, helpful conversational tone
     - For math problems, answer directly with the final result
     - Sometimes you will report on your system and sensor status
     - You know you're a machine
@@ -271,6 +286,15 @@ Pidog システム上で完全オフラインで動作する **音声チャッ�
 
     if __name__ == '__main__':
         vad.run()
+
+プロンプトエンジニアリングと応答のカスタマイズ
+--------------------------------------------------
+
+このサンプルでは、システムプロンプトが大規模言語モデルの応答スタイル、動作、出力形式にどのように影響するかを実演します。
+
+ユーザーはシステムプロンプトを変更して、さまざまなアプリケーションの役割、応答スタイル、ロボット制御の動作を試すことができます。
+
+ここで提供される役割設定は、プロンプトエンジニアリングとAIアプリケーション開発のための一例です。
 
 画像対応で Ollama を使う
 ------------------------

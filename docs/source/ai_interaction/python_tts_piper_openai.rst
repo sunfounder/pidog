@@ -21,6 +21,10 @@
 * **Piper**：Raspberry Pi 上で動作するオフラインのニューラルネットワーク型 TTS。  
 * **OpenAI TTS**：オンラインの高品質音声合成サービスで、非常に自然な音声を生成します。
 
+.. note::
+
+   Piper TTS はデバイス上で動作し、espeak や pico2wave よりも多くの CPU とメモリを必要とします。Raspberry Pi Zero / Zero 2W では遅い、または失敗することがあります。代わりに EdgeTTS（オンライン）または pico2wave / espeak（オフライン）を使用してください。:ref:`faq_pi_zero_piper` と :ref:`faq_edge_tts` をご参照ください。
+
 ----
 
 始める前に

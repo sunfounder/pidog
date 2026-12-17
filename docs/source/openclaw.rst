@@ -3,24 +3,35 @@
 
 .. start_using_pidog
 
-21. OpenClawを使用したPiDogの制御
-========================================
+21. OpenClaw AIエージェント統合とロボティクス制御
+========================================================
 
 **OpenClawとは何ですか？**
 
-これはChatGPTのアップグレード版と考えてください。従来のチャットボットは会話（テキスト生成）しかできませんが、OpenClawは行動を起こせます。自然言語の指示を理解し、コマンドの実行、ファイル管理、各種ツールの呼び出しなど、実際にコンピュータ上で操作を実行できます。
+OpenClawは、自然言語の指示を解釈し、コマンドの実行、ファイル管理、各種ツールの呼び出しなど、コンピュータ上で操作を実行するAIエージェントフレームワークです。
 
-以下は素晴らしい応用事例です：
+典型的な応用シナリオは次のとおりです：
 
 * **個人用万能アシスタント：** スケジュール管理、リマインダー設定、タスク追跡を任せられます。チャットアプリ（Telegram、WhatsAppなど）で指示するだけで、記憶して実行します。
 * **自動化の「接着剤」：** 様々なサービスの結びつけ役として機能します。例えば、Webサイトの価格変更を監視させ、値下がりを検出したら自動的にn8n自動化ワークフローを起動して、メール通知を送信できます。
 * **専用開発アシスタント：** サーバー管理、スクリプト実行、ログ確認などを手伝わせられます。「システム負荷を確認して」と言うだけで、サーバーにSSH接続してコマンドを実行し、結果を返してくれます。
-* **ハードウェアの「遊び相手」：** これは非常に興味深い用途です。Raspberry Piに接続されたハードウェアをOpenClawに制御させられます。例えば、開発者はこれを使って機械アーム付きのロボット掃除機を制御したり、レーシングシミュレーターのデータを分析してLED画面に表示させたりしました。Raspberry Pi公式チームも、コードを一行も書かずに会話だけで結婚式用の自動写真ブースを構築しました！
+* **ハードウェア制御：** Raspberry Piに接続されたハードウェアをOpenClawに制御させることができます。例えば、開発者はこれを使って機械アーム付きのロボット掃除機を制御したり、レーシングシミュレーターのデータを分析してLED画面に表示させたりしました。Raspberry Pi公式チームも、コードを書かずに会話だけで結婚式用の自動写真ブースを構築しました。
 
 
 .. important::
 
    Raspberry Pi Zero 2Wは512MBのRAMしかありませんが、OpenClawには最低1GBが必要です。そのため、適切に動作しません。Raspberry Pi 4/5以上をお勧めします。
+
+OpenClaw AIエージェント開発
+-----------------------------
+
+このプロジェクトでは、OpenClawとPiDogロボティクスプラットフォームの統合を実演します。
+
+ユーザーはAIエージェント環境を設定し、対応する言語モデルを接続し、エージェントをPiDogロボティクス制御インターフェースと統合します。
+
+このプロジェクトにより、自然言語コマンド、AIエージェントのワークフロー、ハードウェアとの連携、プログラム可能なロボット動作を試すことができます。
+
+操作する前に、エージェントの権限と利用可能なハードウェア制御機能を確認してください。
 
 OpenClawのクイックスタート
 ------------------------------
@@ -59,10 +70,6 @@ OpenClawの能力をできるだけ早く体験したい場合は、この方法
 
     .. image:: /img/openclaw/paste_api_key_open_claw.png
 
-.. |link_openai_platform| raw:: html
-
-    <a href="https://platform.openai.com/settings/organization/api-keys" target="_blank">OpenAI Platform</a>
-
 8.  |link_openai_platform| にアクセスしてログインします。**API keys** ページで **Create new secret key** をクリックします。
 
     .. image:: /img/openclaw/llm_openai_create.png
@@ -75,33 +82,23 @@ OpenClawの能力をできるだけ早く体験したい場合は、この方法
 
     .. image:: /img/openclaw/llm_openai_copy.png
 
-11. キーをOpenClawの設定に貼り付けます。
+11. APIキーをOpenClawの設定に貼り付けます。
 
-    .. image:: /img/openclaw/paste_api_key_enter_open_claw.png
+APIキーが受け入れられたら、残りのセットアップはOpenClawのGUIで完了します。正確なラベルはOpenClawのバージョンによって変更される場合があります。以下のリストを設定チェックリストとして使用してください：
 
-12. 使用するModelを選択します。この例では **Keep current** を使用します。
+* **プロバイダーとモデル**：AIプロバイダーを確認し、使用するモデルを選択します。
+* **チャンネル**：必要に応じてTelegram、WhatsApp、Discordなどの通信サービスを接続します。TUIでローカルにPiDogを制御するだけの場合は、この手順をスキップできます。
+* **スキル**：PiDogスキルは後で下記のとおりインストールできます。追加の組み込みスキルは今のところスキップできます。
+* **フック**：コマンドのログ記録とセッションの記憶が必要な場合は、``command-logger`` と ``session-memory`` を有効にします。
+* **完了**：ウィザードを終了してOpenClawを起動します。
 
-    .. image:: /img/openclaw/model_config_open_claw.png
+.. note::
 
-13. 次はチャンネル選択です。チャンネルとは、OpenClawが対応する通信サービス（Telegram、WhatsApp、Discordなど）を指します。下矢印キーを使って「Skip for now」オプションを選択し、Enterを押します。
+   セットアップ中にオプションが不明な場合は、OpenClaw自体に確認できます。
 
-    .. image:: /img/openclaw/channel_open_claw.png
+.. note::
 
-14. 次に、すぐにスキルを設定するかどうか尋ねられます。「Yes」を選択し、Enterを押します。
-
-    .. image:: /img/openclaw/config_skill_open_claw.png
-
-15. 必要なスキルをインストールします。次の例では、「Skip for now」オプションを選択し（スペースバーを押して選択）、Enterを押します。
-
-    .. image:: /img/openclaw/install_skill_open_claw.png
-
-16. 次はフックです。「command-logger」と「session-memory」をオンにします。
-
-    .. image:: /img/openclaw/hooks2_open_claw.png
-
-17. インストールが完了しました。「Hatch in TUI」を選択してEnterを押すと、OpenClawを起動できます。
-
-   .. image:: /img/openclaw/hatch_open_claw.png
+   OpenClaw Gatewayが実行されている場合、フックの設定がブロックされることがあります。通常、OpenClawはゲートウェイを停止し、フックを設定して、ゲートウェイを再起動するよう促します。``session-memory`` フックを有効にする場合、OpenClawはこの手順を自動的に処理できます。設定を適用した後、前進するなどのPiDogコマンドをテストしてください。
 
 .. note:: 
    
@@ -171,7 +168,7 @@ PiDogスキルのインストール
 
       cp -r ~/pidog/pidog-control ~/.openclaw/workspace/skills/pidog-control/
 
-   .. note:: ``~/pidog-skill`` は、PiDogスキルファイルが実際に配置されているパスに置き換えてください。
+   .. note:: ``~/pidog/pidog-control`` は、PiDogスキルファイルが実際に配置されているパスに置き換えてください。
 
 3.  **インストールを確認します**。スキルファイルを確認します：
 
@@ -187,6 +184,10 @@ PiDogスキルのテスト
 ------------------------------
 
 OpenClawでスキルを使用する前に、端末から直接基本機能をテストすることをお勧めします。
+
+.. important::
+
+   以下のコマンドのパスはすべて例です。コマンドを実行する前に、``~/.openclaw/workspace/skills/pidog-control/`` およびその他のファイルパス（サウンドファイルのパスを含む）を、お使いのシステム上の実際のパスに置き換えてください。
 
 **手順1：PiDogの状態を確認**
 

@@ -12,15 +12,18 @@
 
     👉 私たちと一緒に探索し、創造する準備はできていますか？[|link_sf_facebook|]をクリックして今すぐ参加しましょう！
 
-ハードウェア
-==================
+ハードウェア構成と技術仕様
+====================================================
 
 コードを書いているとき、各モジュールの動作方法や各ピンの役割を知る必要があるかもしれません。この章では、各モジュールの機能、技術的なパラメーター、動作原理について説明します。
+
+PiDogは **SF006PRO** デジタルサーボを使用しています。サーボの説明とパラメータについては :ref:`cpn_sf006pro_servo` を、メーカーの完全な仕様書については :download:`SF006PROサーボ データシート <files/sf006pro-datasheet.pdf>` をご参照ください。
 
 .. toctree::
     :maxdepth: 1
 
     cpn_robot_hat
+    ../_shared/component/cpn_servo_sf006pro
     ../_shared/component/cpn_camera_module
     cpn_sound_direction
     cpn_6dof_imu

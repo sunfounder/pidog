@@ -20,12 +20,12 @@
 import sphinx_rtd_theme
 import time
 
-project = 'SunFounder PiDog Kit'
+project = 'SunFounder PiDog – AI Robotics Development Kit for Raspberry Pi'
 copyright = f'{time.localtime().tm_year}, SunFounder'
 author = 'sunfounder'
 
 # The full version, including alpha/beta/rc tags
-release = '1.0'
+# release = '1.1'
 
 
 # -- General configuration ---------------------------------------------------
@@ -73,6 +73,7 @@ html_theme_options = {
 #
 html_theme = 'sphinx_rtd_theme'
 html_theme_path = [sphinx_rtd_theme.get_html_theme_path()]
+html_title = 'PiDog Technical Documentation'
 
 
 html_js_files = [
