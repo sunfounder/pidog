@@ -12,10 +12,10 @@
 
    👉 Ready to explore and create with us? Click [|link_sf_facebook|] and join today!
 
-12. Play PiDog with APP
-=============================
+12. Control PiDog with App
+==============================
 
-In this lesson, you'll learn how to use the **SunFounder Controller App** to control your PiDog. This approach makes controlling your robotic dog more intuitive and interactive.
+In this lesson, you'll learn how to use the **SunFounder Controller App** to remotely control PiDog through a user-defined control interface.
 
 .. raw:: html
 
@@ -29,7 +29,7 @@ You need to download the APP on your phone/tablet first, then connect to the WLA
 
 .. _app_control:
 
-Control Pidog with App
+Control PiDog with App
 ----------------------------
 
 

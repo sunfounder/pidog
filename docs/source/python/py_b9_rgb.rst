@@ -15,7 +15,7 @@
 9. PiDog RGB Strip
 ========================
 
-There is an RGB Strip on PiDog's chest, which PiDog can use to express emotions.
+There is an RGB Strip on PiDog's chest, which PiDog can use to simulate expressive behaviors.
 
 You can call the following function to control it.
 

@@ -2,25 +2,36 @@
 
 .. start_using_pidog
 
-21. Using OpenClaw to Control PiDog
-========================================
+21. OpenClaw AI Agent Integration & Robotics Control
+========================================================
 
 
 **What is OpenClaw?**
 
-Think of it as an upgraded version of ChatGPT. While traditional chatbots can only talk (generate text), OpenClaw can take action. It understands your natural language instructions and can actually perform operations on your computer, such as running commands, managing files, and calling various tools.
+OpenClaw is an AI agent framework that interprets natural-language instructions and performs actions on a computer, such as running commands, managing files, and calling tools.
 
-Here are some fantastic application scenarios:
+Typical application scenarios include:
 
 * **Personal All-around Assistant:** Let it help you manage your schedule, set reminders, and track tasks. You just need to tell it in a chat app (like Telegram, WhatsApp), and it will remember and execute.
 * **Automation "Glue":** It can act as a binder for your various services. For example, you can have it monitor a website for price changes. Once a price drop is detected, it can automatically trigger an n8n automation workflow to send you an email notification.
 * **Dedicated Development Assistant:** Have it help you manage servers, run scripts, and check logs. You can simply say, "Check the system load for me," and it can SSH into your server, execute the command, and return the results.
-* **Hardware "Playmate":** This is a very interesting use case. You can have OpenClaw control hardware connected to a Raspberry Pi. For example, a developer used it to control a robotic vacuum cleaner with a mechanical arm, or even had it help analyze racing simulator data and display it on an LED screen. The official Raspberry Pi team even used it to build an automatic photo booth for a wedding, just through conversation, without writing a single line of code!
+* **Hardware Control:** OpenClaw can control hardware connected to a Raspberry Pi. For example, a developer used it to control a robotic vacuum cleaner with a mechanical arm, or to analyze racing simulator data and display it on an LED screen. The official Raspberry Pi team also used it to build an automatic photo booth for a wedding through conversation, without writing code.
 
 
 .. important::
 
    The Raspberry Pi Zero 2W has only 512MB of RAM, while OpenClaw requires a minimum of 1GB. Therefore, it cannot run properly. A Raspberry Pi 4/5 or higher is recommended.
+
+OpenClaw AI Agent Development
+-----------------------------
+
+This project demonstrates the integration of OpenClaw with the PiDog robotics platform.
+
+Users configure the AI agent environment, connect a compatible language model, and integrate the agent with the PiDog robotics control interface.
+
+The project enables experimentation with natural language commands, AI agent workflows, hardware interaction, and programmable robotic actions.
+
+Users should review the agent's permissions and available hardware control functions before operation.
 
 Quick Start OpenClaw
 ------------------------------
@@ -61,10 +72,6 @@ If you want to experience the power of OpenClaw as quickly as possible, use this
 
     .. image:: /img/openclaw/paste_api_key_open_claw.png
 
-.. |link_openai_platform| raw:: html
-
-    <a href="https://platform.openai.com/settings/organization/api-keys" target="_blank">OpenAI Platform</a>
-
 8.  Go to |link_openai_platform| and log in. On the **API keys** page, click **Create new secret key**.
 
     .. image:: /img/openclaw/llm_openai_create.png
@@ -77,35 +84,23 @@ If you want to experience the power of OpenClaw as quickly as possible, use this
 
     .. image:: /img/openclaw/llm_openai_copy.png
 
-11. Paste the key into the OpenCLaw configuration.
+11. Paste the API key into the OpenClaw configuration.
 
-    .. image:: /img/openclaw/paste_api_key_enter_open_claw.png
+After the API key is accepted, finish the remaining setup in the OpenClaw GUI. The exact labels may change between OpenClaw versions; use the following list as a configuration checklist:
 
-12. Select the Model you want to use. In this example, we will use **Keep current**.
+* **Provider and model**: confirm the AI provider and select the model you want to use.
+* **Channels**: connect communication services such as Telegram, WhatsApp, or Discord if needed. If you only control PiDog locally through the TUI, you can skip this step.
+* **Skills**: the PiDog Skill can be installed later as described below. Additional built-in skills can be skipped for now.
+* **Hooks**: enable ``command-logger`` and ``session-memory`` if you need command logging and session memory.
+* **Completion**: finish the wizard and start OpenClaw.
 
-    .. image:: /img/openclaw/model_config_open_claw.png
+.. note::
 
-13. Next is the channel selection. Channels refer to the communication services supported by OpenClaw, such as Telegram, WhatsApp, Discord, and more. Use the down arrow key to select the "Skip for now" option, then press Enter.
+   If you are unsure about an option during setup, you can ask OpenClaw itself for guidance.
 
-    .. image:: /img/openclaw/channel_open_claw.png
+.. note::
 
-14. Next, you will be prompted to configure skills immediately. Select "Yes" and press Enter.
-
-    .. image:: /img/openclaw/config_skill_open_claw.png
-
-15. Install the skills you need. In the following example, we select the "Skip for now" option (press the spacebar to select), then press Enter.
-
-    .. image:: /img/openclaw/install_skill_open_claw.png
-
-
-16. Next are Hooks; we will check "command-logger" and "session-memory".
-
-    .. image:: /img/openclaw/hooks2_open_claw.png
-
-
-17. The installation is now complete. You can start OpenClaw by Selecting "Hatch in TUI" and pressing Enter.
-
-   .. image:: /img/openclaw/hatch_open_claw.png
+   If the OpenClaw Gateway is running, setting a hook may be blocked. OpenClaw normally prompts you to stop the gateway, set the hook, and restart the gateway. When enabling the ``session-memory`` hook, OpenClaw can handle this sequence automatically. After the settings are applied, test a PiDog command such as moving forward.
 
 
 .. note:: 
@@ -176,7 +171,7 @@ Follow these steps to install the PiDog Skill for OpenClaw:
 
       cp -r ~/pidog/pidog-control ~/.openclaw/workspace/skills/pidog-control/
 
-   .. note:: Replace ``~/pidog-skill`` with the actual path where your PiDog skill files are located.
+   .. note:: Replace ``~/pidog/pidog-control`` with the actual path where your PiDog skill files are located.
 
 3. **Verify the installation** by checking the skill files:
 
@@ -192,6 +187,10 @@ Testing PiDog Skill
 ------------------------------
 
 Before using the skill with OpenClaw, it's recommended to test the basic functionality directly from the terminal.
+
+.. important::
+
+   All paths in the following commands are examples. Replace ``~/.openclaw/workspace/skills/pidog-control/`` and any other file path (including sound file paths) with the actual paths on your system before running the commands.
 
 **Step 1: Check PiDog Status**
 

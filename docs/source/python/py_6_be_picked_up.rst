@@ -15,7 +15,7 @@
 6. Be Picked Up
 ===================
 
-Try lifting your PiDog from the ground, PiDog will feel like it can fly, and it will cheer in a superman pose.
+Lift PiDog from the ground. When the 6-DOF IMU detects a weightless state, PiDog executes a predefined pose sequence with audio output.
 
 .. image:: img/py_6.gif
 
@@ -31,7 +31,7 @@ Try lifting your PiDog from the ground, PiDog will feel like it can fly, and it 
     sudo python3 6_be_picked_up.py
 
 After the program runs, the 6-DOF IMU Module will always calculate the acceleration in the vertical direction.
-If PiDog is calculated to be in a state of weightlessness, PiDog assumes a superman pose and cheers.
+If PiDog is calculated to be in a state of weightlessness, PiDog executes the predefined pose sequence and plays the associated audio.
 Otherwise, consider PiDog to be on flat ground and make a standing pose.
 
 

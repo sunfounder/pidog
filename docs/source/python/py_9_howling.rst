@@ -16,7 +16,7 @@
 ===============
 
 
-PiDog is not only a cute puppy, but also a mighty dog. Come hear it howl!
+This example demonstrates synchronized audio playback and programmable robotic motion by implementing a predefined howling behavior.
 
 
 .. image:: img/py_9.gif

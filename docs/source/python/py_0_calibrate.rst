@@ -12,8 +12,8 @@
 
     👉 Ready to explore and create with us? Click [|link_sf_facebook|] and join today!
 
-2. Calibrating PiDog
-=============================
+2. Servo Calibration & Motion System Setup
+==============================================
 
 **Introduction**
 

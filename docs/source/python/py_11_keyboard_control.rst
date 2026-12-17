@@ -12,11 +12,11 @@
 
     👉 Ready to explore and create with us? Click [|link_sf_facebook|] and join today!
 
-11. Play PiDog with Keyboard
+11. Control PiDog with Keyboard
 ======================================
 
 
-In this example, we will use the keyboard to control PiDog. You can press these keys in the terminal to make it act.
+In this example, we will use the keyboard to control PiDog. You can press the following keys in the terminal to execute the corresponding actions.
 
 
 .. list-table:: 

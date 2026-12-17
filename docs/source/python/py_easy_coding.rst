@@ -12,8 +12,8 @@
 
     👉 Ready to explore and create with us? Click [|link_sf_facebook|] and join today!
 
-4. Easy Coding
-======================
+4. Robotics Programming Fundamentals
+========================================
 Here, we delve into various functions, breaking them down for a comprehensive understanding. 
 Each sub-topic is dedicated to a specific function, making it easier for you to grasp and implement them. 
 Whether it's initiating parameters, controlling specific movements, or incorporating sensory inputs, we've covered them all. 

@@ -51,7 +51,7 @@ You can call the following function to make PiDog do these actions directly.
 
 **Here is an example of usage:**
 
-1. Do ten push-ups, then sit on the floor and act cute.
+1. Execute ten push-up motion cycles, transition to a sitting posture, and perform a predefined expressive motion sequence.
 
 .. code-block:: python
 
@@ -66,7 +66,7 @@ You can call the following function to make PiDog do these actions directly.
         my_dog.do_action("push_up", step_count=10, speed=60)
         my_dog.wait_all_done()
         
-        # act cute
+        # Execute expressive motion sequence
         my_dog.do_action("sit", speed=60)
         my_dog.do_action("wag_tail", step_count=100,speed=90)
         my_dog.do_action("tilting_head", step_count=5, speed=20)

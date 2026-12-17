@@ -12,14 +12,15 @@
 
     👉 Ready to explore and create with us? Click [|link_sf_facebook|] and join today!
 
-SunFounder Raspberry Pi Robot - |link_Pi_Dog|
-=================================================
+SunFounder PiDog – AI Robotics Development Kit for Raspberry Pi
+=================================================================
 
 * |link_PiDog|
 
 .. image:: img/pidog.jpg
     :width: 300
     :align: center
+    :alt: SunFounder PiDog AI robotics development kit
 
 Thank you for choosing our |link_Pi_Dog|.
 
@@ -36,57 +37,45 @@ Thank you for choosing our |link_Pi_Dog|.
     
     Please click on the respective links to access the document in your preferred language.
 
+PiDog is a programmable quadruped AI robotics development kit based on the Raspberry Pi platform, designed for makers, developers, engineers, educators, and advanced technology learners aged 16 and above.
 
-PiDog is a Raspberry Pi pet robot with aluminum alloy structure. It can act as a mechanical pet, show cuteness to you, and interact with you.
+Featuring an aluminum alloy structure, 12 metal gear servo motors, a Robot HAT expansion board, a camera module, and multiple sensors, PiDog provides an expandable platform for robotics engineering and embedded systems development.
 
-It is equipped with a camera module, which can perform color recognition, face detection and other projects;
-12 metal gear servos support it to walk, stand, sit, shake its head, and pose in various poses;
-The ultrasonic module on the head enables it to quickly detect obstacles ahead;
-Special touch sensors allow it to respond to your touch;
-The Light Board on the chest can emit colorful light effects, and with the speaker equipped with the robot HAT, PiDog can express emotions such as happiness and excitement.
-In addition, PiDog is also equipped with a sound direction sensor and a 6-DOF IMU module to realize more complex and interesting usage scenarios.
+It is intended for robotics development, technical education, AI experimentation, and engineering applications. A Raspberry Pi single-board computer is required and is not included, and assembly and software setup are required before operation.
 
+Product Versions
+----------------
 
-If you have any questions, please send an email to service@sunfounder.com and we will respond as soon as possible.
+**V2 Version**
 
+.. figure:: img/pidog_v2_box.png
+    :width: 500
+    :align: center
+    :alt: PiDog V2 Version - AI Robotics Development Kit for Raspberry Pi. Designed for Ages 16+. Raspberry Pi Not Included.
 
+    PiDog V2 Version. Designed for Ages 16+. Raspberry Pi Not Included.
 
-The product is available in two versions: Standard and V2.
-
+Compatible with Raspberry Pi 3/4/5 and Zero 2W.
 
 **Standard Version**
 
+.. figure:: img/pidog_v1_box.png
+    :width: 500
+    :align: center
+    :alt: PiDog Standard Version - AI Robotics Development Kit for Raspberry Pi. Designed for Ages 16+. Raspberry Pi Not Included.
 
-    .. image:: img/pidog_v1_box.png
-     :width: 500
+    PiDog Standard Version. Designed for Ages 16+. Raspberry Pi Not Included.
 
+Compatible with Raspberry Pi 3B+/4B and Zero 2W. Not compatible with Raspberry Pi 5.
 
-Designed for compatibility with most Raspberry Pi models, this version offers full functionality of the kit. Notably, its servo motors and Robot HAT are not compatible with Raspberry Pi 5, making the standard version unsuitable for use with this model.
+See :ref:`product_overview` for intended use, detailed technical specifications, supplied configuration, and the development workflow.
 
- 
-**V2 Version**
-
-
-    .. image:: img/pidog_v2_box.png
-     :width: 500
-
-
-This upgraded iteration features an updated Robot HAT and servo configuration, enabling compatibility with Raspberry Pi 3/4/5 and Zero 2W. The enhancements allow expanded creative applications on Raspberry Pi 5 while maintaining backward compatibility with earlier models.
-
-Key technical distinctions:
-
-* Hardware iteration: V2 redesigns servo drivers and HAT circuitry for RPi5's GPIO voltage requirements
-* Model coverage: Standard supports RPi 3B+/4B/Zero 2W; V2 adds RPi5 support
-* Power management: V2 optimizes power delivery for RPi5's higher current demands
-
-
-
-**Content**
+**Contents**
 
 .. toctree::
     :maxdepth: 2
 
-    About This Kit <self>
+    product_overview
     assemble_video
     python/play_with_python
     ai_interaction/ai_interaction
@@ -98,4 +87,3 @@ Copyright Notice
 --------------------------
 
 All contents including but not limited to texts, images, and code in this manual are owned by the SunFounder Company. You should only use it for personal study,investigation, enjoyment, or other non-commercial or nonprofit purposes, under therelated regulations and copyrights laws, without infringing the legal rights of the author and relevant right holders. For any individual or organization that uses these for commercial profit without permission, the Company reserves the right to take legal action.
-

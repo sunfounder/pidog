@@ -1,5 +1,6 @@
-# SunFounder PiDog Kit
-This repository is for PiDog Kit. you can buy it on [our website](https://www.sunfounder.com/), or search sunfounder in Amazon.
+# SunFounder PiDog – AI Robotics Development Kit for Raspberry Pi
+
+This repository contains the documentation for the SunFounder PiDog Kit, a programmable quadruped AI robotics development kit based on the Raspberry Pi platform. You can buy it on [our website](https://www.sunfounder.com/), or search sunfounder in Amazon.
 
 Quick Links:
 
@@ -13,9 +14,13 @@ Quick Links:
 <a id="about_this_kit"></a>
 ## About this kit:
 
-This kit contains a variety of components, including displays, sounds, drivers, controllers and sensors, which allows you to gain a comprehensive understanding of electronic devices.
+PiDog is designed for makers, developers, engineers, educators, robotics enthusiasts, and advanced technology learners aged 16 and above. It is intended for robotics development, technical education, AI experimentation, and engineering applications.
 
-Additionally, we offer three programming languages. MicroPython, C/C++ (Arduino) and Piper Make are all available. To help you get started quickly, each language has targeted and interesting projects, so you can pick one that meets your needs.
+Featuring an aluminum alloy mechanical structure, 12 metal gear servo motors, a Robot HAT expansion board, a camera module, an ultrasonic distance sensor, a sound direction sensor, a 6-DOF IMU, dual touch sensors, and a programmable RGB light board, PiDog provides an expandable platform for robotics engineering and embedded systems development.
+
+Through Python programming and configurable software libraries, users can explore quadruped motion control, computer vision, sensor integration, speech recognition, speech synthesis, large language model integration, and AI agent development.
+
+A Raspberry Pi single-board computer, microSD card, and external power adapter must be prepared separately. Mechanical assembly, hardware installation, operating system configuration, software installation, and the applicable servo calibration procedures are required before operating the robot.
 
 
 <a id="update"></a>
@@ -43,7 +48,7 @@ Additionally, we offer three programming languages. MicroPython, C/C++ (Arduino)
 
 <a id="about_sunfounder"></a>
 ## About SunFounder
-SunFounder is a company focused on STEAM education with products like open source robots, development boards, STEAM kit, modules, tools and other smart devices distributed globally. In SunFounder, we strive to help elementary and middle school students as well as hobbyists, through STEAM education, strengthen their hands-on practices and problem-solving abilities. In this way, we hope to disseminate knowledge and provide skill training in a full-of-joy way, thus fostering your interest in programming and making, and exposing you to a fascinating world of science and engineering. To embrace the future of artificial intelligence, it is urgent and meaningful to learn abundant STEAM knowledge.
+SunFounder is a company focused on STEAM education with products like open source robots, development boards, STEAM kit, modules, tools and other smart devices distributed globally. In SunFounder, we strive to help students, educators, and hobbyists through STEAM education strengthen their hands-on practices and problem-solving abilities. In this way, we hope to disseminate knowledge and provide skill training in a full-of-joy way, thus fostering your interest in programming and making, and exposing you to a fascinating world of science and engineering. To embrace the future of artificial intelligence, it is urgent and meaningful to learn abundant STEAM knowledge.
 
 <a id="license"></a>
 ## License

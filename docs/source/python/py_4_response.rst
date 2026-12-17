@@ -15,7 +15,7 @@
 4. Response
 ================
 
-In this project, PiDog will interact with you in an interesting way.
+In this project, PiDog processes ultrasonic distance and touch sensor inputs and executes programmable robotic responses.
 
 If you reach out and grab PiDog's head from the front, it will bark vigilantly.
 
@@ -24,7 +24,7 @@ If you reach out and grab PiDog's head from the front, it will bark vigilantly.
     :width: 430
 
 
-But if you reach out from behind it and pet its head, it will enjoy it very much.
+When the touch sensor is activated from the rear of the head, PiDog executes a predefined motion response. This example demonstrates touch sensor input processing and event-driven robotic control.
 
 .. raw:: html
 

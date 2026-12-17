@@ -14,19 +14,30 @@
 
 .. _ai_voice_assistant_robot:
 
-20. AI Voice Assistant Dog
-===========================
+20. AI Voice Assistant Development
+======================================
 
-This lesson transforms your Pidog into an **AI-powered voice assistant dog** 🐶.  
-The robot can wake up to your voice, understand what you say, talk back with personality,  
-and express its “feelings” through movements, gestures, and LED lighting effects.
+This lesson demonstrates how to integrate an **AI voice assistant** into PiDog.
+The robot can respond to voice commands, process speech with STT, generate replies with an LLM, speak through TTS,
+and execute programmable movements, gestures, and LED lighting effects.
 
-You'll build a **fully interactive robotic companion** using:
+In this project, users will develop an interactive AI robotics application by integrating large language models, speech recognition, speech synthesis, and programmable robotic motion control. The application uses:
 
 * **LLM**: Large Language Model (e.g., OpenAI GPT or Doubao) for natural conversation.  
 * **STT**: Speech-to-Text for voice recognition.  
 * **TTS**: Text-to-Speech for expressive voice replies.  
 * **Sensors + Actions**: Ultrasonic sensing, camera vision (optional), touch sensors, and built-in expressive movements.
+
+AI Voice Interaction and Data Processing
+----------------------------------------
+
+This project demonstrates the integration of speech recognition, large language models, speech synthesis, and robotic action control.
+
+Depending on the selected configuration, voice, text, and image inputs may be processed locally or transmitted to third-party AI services.
+
+Generative AI responses may vary and may contain inaccurate or inappropriate content. Users are responsible for reviewing the selected AI service's data processing practices, configuring the application appropriately, and evaluating its outputs before deployment.
+
+This project is intended for technical development and experimentation by the manufacturer's intended user group.
 
 ----
 
@@ -45,6 +56,12 @@ You should already have:
 * A working **microphone** and **speaker** on your Pidog.  
 * A **valid API key** stored in ``secret.py``.  
 * A stable network connection (a **wired connection** is recommended for better stability).
+
+
+
+.. note::
+
+   The example uses **Piper TTS** by default. On Raspberry Pi Zero / Zero 2W, Piper TTS may be slow or fail because of limited CPU and memory. Use **EdgeTTS (online)** or **pico2wave / espeak (offline)** instead. See :ref:`faq_pi_zero_piper` and :ref:`faq_edge_tts`.
 
 ----
 

@@ -12,10 +12,10 @@
 
     👉 Ready to explore and create with us? Click [|link_sf_facebook|] and join today!
 
-12. Pat the PiDog's Head
-=========================
+12. Dual Touch Sensor Input
+===============================
 
-The Touch Swich on the head of PiDog can detect how you touch it. You can call the following functions to use it.
+The touch switch on PiDog's head detects touch position and direction. Use the following function to read its state.
 
 .. code-block:: python
 
@@ -23,7 +23,7 @@ The Touch Swich on the head of PiDog can detect how you touch it. You can call t
 
 * Touch the module from left to right (front to back for PiDog's orientation), it will return ``"LS"``.
 * Touch the module from right to left, it will return ``"RS"``.
-* Touch the module If the left side of the module is touched, it will return ``"L"``.
+* If the left side of the module is touched, it will return ``"L"``.
 * If the right side of the module is touched, it will return ``"R"``.
 * If the module is not touched, it will return ``"N"``.
 

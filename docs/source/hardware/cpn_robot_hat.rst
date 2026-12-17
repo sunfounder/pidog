@@ -31,7 +31,7 @@ as well as a motor driver chip, I2S audio module and mono speaker.
 As well as the GPIOs that lead out of the Raspberry Pi itself.
 
 It also comes with a Speaker, 
-which can be used to play background music, sound effects and implement TTS functions to make your project more interesting.
+which can be used to play background music and sound effects and implement TTS functions.
 
 Accepts 7-12V power input with 2 battery indicators, 1 charge indicator and 1 power indicator. 
 The board also has a user available LED and a button for you to quickly test some effects.
