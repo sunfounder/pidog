@@ -1,4 +1,4 @@
-﻿.. note::
+.. note::
 
    你好，欢迎加入 SunFounder 的 Raspberry Pi & Arduino & ESP32 爱好者 Facebook 社区！与众多爱好者一起深入探索 Raspberry Pi、Arduino 和 ESP32。
 
@@ -19,6 +19,10 @@
 
 * **Piper**：本地 TTS 引擎，在 Raspberry Pi 上离线运行。
 * **OpenAI TTS**：在线服务，提供非常自然、类似人声的语音。
+
+.. note::
+
+   Piper TTS 在设备本地运行，比 espeak 或 pico2wave 需要更多的 CPU 和内存。在 Raspberry Pi Zero / Zero 2W 上它可能运行缓慢或失败；请改用 EdgeTTS（在线）或 pico2wave / espeak（离线）。参见 :ref:`faq_pi_zero_piper` 和 :ref:`faq_edge_tts`。
 
 开始之前
 ----------------

@@ -12,14 +12,15 @@
 
     👉 准备好和我们一起探索和创造了吗？点击 [|link_sf_facebook|] 立即加入！
 
-SunFounder Raspberry Pi Robot - |link_Pi_Dog|
-=================================================
+SunFounder PiDog – 面向 Raspberry Pi 的 AI 机器人开发套件
+=================================================================
 
 * |link_PiDog|
 
 .. image:: img/pidog.jpg
     :width: 300
     :align: center
+    :alt: SunFounder PiDog AI 机器人开发套件
 
 感谢您选择我们的 |link_Pi_Dog|。
 
@@ -37,56 +38,45 @@ SunFounder Raspberry Pi Robot - |link_Pi_Dog|
     请点击相应链接，以您偏好的语言查看文档。
 
 
-PiDog 是一款采用铝合金结构的 Raspberry Pi 宠物机器人。它可以作为一只机械宠物，向您撒娇并与您互动。
+PiDog 是一款基于 Raspberry Pi 平台的可编程四足 AI 机器人开发套件，专为 16 岁及以上的创客、开发者、工程师、教育工作者、机器人爱好者及高阶技术学习者设计。
 
-它配备了摄像头模块，可以实现颜色识别、人脸检测等功能；
-12 个金属齿轮舵机支持它行走、站立、坐下、摇头和各种姿势摆拍；
-头部的超声波模块使其能够快速检测前方的障碍物；
-特殊的触摸传感器让它能对您的触摸做出响应；
-胸口的灯板可以发出多彩的光效，配合 Robot HAT 所配备的扬声器，PiDog 能够表达开心、兴奋等情绪。
-此外，PiDog 还配备了声音方向传感器和 6 轴 IMU 模块，以实现更复杂、更有趣的使用场景。
+PiDog 采用铝合金结构，配备 12 个金属齿轮舵机、Robot HAT 扩展板、摄像头模块和多种传感器，为机器人工程和嵌入式系统开发提供可扩展的平台。
 
+它面向机器人开发、技术教育、AI 实验和工程应用。需要另行准备 Raspberry Pi 单板计算机（不包含在套件内），并在操作前完成组装和软件配置。
 
-如果您有任何问题，请发送邮件至 service@sunfounder.com，我们会尽快回复。
-
-
-
-该产品提供 Standard 和 V2 两个版本。
-
-
-**Standard 版本**
-
-
-    .. image:: img/pidog_v1_box.png
-     :width: 500
-
-
-该版本设计兼容大多数 Raspberry Pi 型号，提供套件的全部功能。需要注意的是，其舵机和 Robot HAT 不兼容 Raspberry Pi 5，因此 Standard 版本不适合与 Raspberry Pi 5 搭配使用。
-
+产品版本
+----------------
 
 **V2 版本**
 
+.. figure:: img/pidog_v2_box.png
+    :width: 500
+    :align: center
+    :alt: PiDog V2 版本 - 面向 Raspberry Pi 的 AI 机器人开发套件。专为 16 岁及以上用户设计。不包含 Raspberry Pi。
 
-    .. image:: img/pidog_v2_box.png
-     :width: 500
+    PiDog V2 版本。专为 16 岁及以上用户设计。不包含 Raspberry Pi。
 
+兼容 Raspberry Pi 3/4/5 和 Zero 2W。
 
-这一升级版本采用了更新的 Robot HAT 和舵机配置，兼容 Raspberry Pi 3/4/5 和 Zero 2W。这些改进在保持与旧型号向后兼容的同时，扩展了在 Raspberry Pi 5 上的创意应用。
+**Standard 版本**
 
-主要技术区别：
+.. figure:: img/pidog_v1_box.png
+    :width: 500
+    :align: center
+    :alt: PiDog Standard 版本 - 面向 Raspberry Pi 的 AI 机器人开发套件。专为 16 岁及以上用户设计。不包含 Raspberry Pi。
 
-* 硬件迭代：V2 重新设计了舵机驱动和 HAT 电路，以满足 RPi5 的 GPIO 电压要求
-* 型号覆盖：Standard 支持 RPi 3B+/4B/Zero 2W；V2 增加了对 RPi5 的支持
-* 电源管理：V2 优化了供电设计，满足 RPi5 更高的电流需求
+    PiDog Standard 版本。专为 16 岁及以上用户设计。不包含 Raspberry Pi。
 
+兼容 Raspberry Pi 3B+/4B 和 Zero 2W。不兼容 Raspberry Pi 5。
 
+关于预期用途、详细技术规格、供货配置和开发流程，请参阅 :ref:`product_overview`。
 
 **目录**
 
 .. toctree::
     :maxdepth: 2
 
-    About This Kit <self>
+    product_overview
     assemble_video
     python/play_with_python
     ai_interaction/ai_interaction

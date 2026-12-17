@@ -15,7 +15,7 @@
 12. 使用 APP 控制 PiDog
 =============================
 
-在本课中，您将学习如何使用 **SunFounder Controller App** 来控制您的 PiDog。这种方式让操控您的机器狗变得更加直观和互动。
+在本课中，您将学习如何使用 **SunFounder Controller App**，通过自定义控制界面远程控制 PiDog。
 
 .. raw:: html
 

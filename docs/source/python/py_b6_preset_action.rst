@@ -37,7 +37,7 @@ PiDog 的库中预先定义了一些常用的动作。
 
 **以下是一个使用示例：**
 
-1. 做十次俯卧撑，然后坐下来卖萌。
+1. 执行十次俯卧撑动作循环，然后转变为坐姿，并执行预设的表现性动作序列。
 
 .. code-block:: python
 
@@ -52,7 +52,7 @@ PiDog 的库中预先定义了一些常用的动作。
         my_dog.do_action("push_up", step_count=10, speed=60)
         my_dog.wait_all_done()
         
-        # 卖萌
+        # 执行表现性动作序列
         my_dog.do_action("sit", speed=60)
         my_dog.do_action("wag_tail", step_count=100,speed=90)
         my_dog.do_action("tilting_head", step_count=5, speed=20)

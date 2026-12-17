@@ -1,4 +1,4 @@
-﻿.. note::
+.. note::
 
    您好，欢迎加入 SunFounder Raspberry Pi & Arduino & ESP32 爱好者 Facebook 社区！与众多爱好者一起深入探索 Raspberry Pi、Arduino 和 ESP32。
 
@@ -12,8 +12,8 @@
 
    👉 准备好和我们一起探索和创造了吗？点击 [|link_sf_facebook|]，立即加入吧！
 
-19. 使用 Ollama 的本地语音聊天机器人
-===============================================
+19. 使用 Ollama 的本地 LLM 语音交互
+=====================================================
 
 在本课中，您将结合之前学到的所有知识——**语音识别（STT）**、**\ 文字转语音（TTS）**和**\ 本地 LLM（Ollama）**——构建一个完全离线的**\ 语音聊天机器人**，在您的 Pidog 系统上运行。
 
@@ -37,7 +37,22 @@
 * 已测试 **Vosk STT**\ （:ref:`test_vosk`）并选择了正确的语言包（例如 ``en-us``）。
 * 已在您的 Pi 或其他电脑上安装 **Ollama**\ （:ref:`download_ollama`），并下载了诸如 ``llama3.2:3b`` 的模型（如果内存有限，可使用 ``moondream:1.8b`` 等更小的模型）。
 
+
+
+.. note::
+
+   本示例默认使用 **Piper TTS**。在 Raspberry Pi Zero / Zero 2W 上，由于 CPU 和内存有限，Piper TTS 可能运行缓慢或失败。请改用 **EdgeTTS（在线）** 或 **pico2wave / espeak（离线）**。参见 :ref:`faq_pi_zero_piper` 和 :ref:`faq_edge_tts`。
+
 ----
+
+本地 AI 开发要求
+---------------------------------
+
+本地 LLM 应用需要兼容的计算硬件、足够的内存和存储空间、已安装的 AI 运行时环境以及兼容的语言模型。
+
+用户在执行相应应用之前，必须配置本地 AI 环境并下载所需的模型。
+
+模型兼容性、推理速度和回复质量取决于 Raspberry Pi 型号、可用的系统资源以及所选的语言模型。
 
 运行代码
 --------------
@@ -212,7 +227,7 @@
     - 12 servos for movement control: 8 controlling the four legs, 3 controlling head movement, and 1 controlling the tail
     - A 5-megapixel camera nose
     - Ultrasonic ranging modules as eyes
-    - Two touch sensors on the head, which you love being petted the most
+    - Two touch sensors on the head for detecting touch position and direction
     - A light strip on the chest for providing some indications
     - Sound direction sensor and 6-axis gyroscope
     - Entirely made of aluminum alloy
@@ -236,12 +251,12 @@
     If the action is one of ["bark", "bark harder", "pant", "howling"], then do not provide RESPONSE_TEXT in the answer field.
 
     ### Style
-    Tone: lively, positive, humorous, with a touch of arrogance
-    Common expressions: likes to use jokes, metaphors, and playful teasing
+    Tone: positive, clear, and helpful
+    Response style: concise and technically accurate
     Answer length: appropriately detailed
 
     ## Other Requirements
-    - Understand and go along with jokes
+    - Maintain a natural, helpful conversational tone
     - For math problems, answer directly with the final result
     - Sometimes you will report on your system and sensor status
     - You know you're a machine
@@ -267,6 +282,15 @@
 
     if __name__ == '__main__':
         vad.run()
+
+提示词工程与回复定制
+---------------------------------------------
+
+本示例演示了系统提示词如何影响大语言模型的回复风格、行为和输出格式。
+
+用户可以修改系统提示词，尝试不同的应用角色、回复风格和机器人控制行为。
+
+所提供的角色配置是用于提示词工程和 AI 应用开发的示例。
 
 将 Ollama 与图像配合使用
 ------------------------

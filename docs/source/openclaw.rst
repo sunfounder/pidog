@@ -1,26 +1,37 @@
-﻿.. _pidog_skill:
+.. _pidog_skill:
 
 .. start_using_pidog
 
-21. 使用 OpenClaw 控制 PiDog
-========================================
+21. OpenClaw AI 智能体集成与机器人控制
+========================================================
 
 
 **什么是 OpenClaw？**
 
-你可以把它看作 ChatGPT 的升级版。传统聊天机器人只能聊天（生成文本），而 OpenClaw 能够**执行操作**。它能理解你的自然语言指令，并在你的计算机上实际执行操作，例如运行命令、管理文件和调用各种工具。
+OpenClaw 是一个 AI 智能体框架，能够理解自然语言指令并在计算机上执行操作，例如运行命令、管理文件和调用工具。
 
-以下是一些精彩的应用场景：
+典型应用场景包括：
 
 * **个人全能助手：** 让它帮你管理日程、设置提醒和跟踪任务。你只需在聊天应用（如 Telegram、WhatsApp）中告诉它，它就会记住并执行。
 * **自动化"胶水"：** 它可以作为连接各种服务的粘合剂。例如，你可以让它监控某个网站的价格变化。一旦检测到降价，它可以自动触发 n8n 自动化工作流，向你发送邮件通知。
 * **专属开发助手：** 让它帮你管理服务器、运行脚本和检查日志。你只需说"帮我检查一下系统负载"，它就能 SSH 到你的服务器，执行命令并返回结果。
-* **硬件"玩伴"：** 这是一个非常有趣的用途。你可以让 OpenClaw 控制连接到 Raspberry Pi 的硬件。例如，有开发者用它控制带机械臂的扫地机器人，甚至用它分析赛车模拟器数据并显示在 LED 屏幕上。官方 Raspberry Pi 团队甚至用它为一场婚礼搭建了自动拍照亭，全程只需对话，无需编写一行代码！
+* **硬件控制：** OpenClaw 可以控制连接到 Raspberry Pi 的硬件。例如，有开发者用它控制带机械臂的扫地机器人，或分析赛车模拟器数据并显示在 LED 屏幕上。官方 Raspberry Pi 团队还通过对话为一场婚礼搭建了自动拍照亭，全程无需编写代码。
 
 
 .. important::
 
    Raspberry Pi Zero 2W 只有 512MB 内存，而 OpenClaw 最低需要 1GB。因此，它无法正常运行。建议使用 Raspberry Pi 4/5 或更高版本。
+
+OpenClaw AI 智能体开发
+-----------------------------
+
+本项目演示了 OpenClaw 与 PiDog 机器人平台的集成。
+
+用户需要配置 AI 智能体环境、连接兼容的语言模型，并将智能体与 PiDog 机器人控制接口集成。
+
+该项目可用于试验自然语言指令、AI 智能体工作流、硬件交互和可编程机器人动作。
+
+在操作前，用户应检查智能体的权限和可用的硬件控制功能。
 
 快速开始 OpenClaw
 ------------------------------
@@ -61,10 +72,6 @@
 
    .. image:: /img/openclaw/paste_api_key_open_claw.png
 
-.. |link_openai_platform| raw:: html
-
-    <a href="https://platform.openai.com/settings/organization/api-keys" target="_blank">OpenAI Platform</a>
-
 8. 前往 |link_openai_platform| 并登录。在 **API keys** 页面，点击 **Create new secret key**。
 
    .. image:: /img/openclaw/llm_openai_create.png
@@ -77,35 +84,23 @@
 
    .. image:: /img/openclaw/llm_openai_copy.png
 
-11. 将密钥粘贴到 OpenCLaw 的配置中。
+11. 将 API 密钥粘贴到 OpenClaw 的配置中。
 
-   .. image:: /img/openclaw/paste_api_key_enter_open_claw.png
+API 密钥被接受后，请在 OpenClaw GUI 中完成其余设置。具体标签可能因 OpenClaw 版本而异；请将以下列表作为配置清单：
 
-12. 选择你想要使用的 Model。在此示例中，我们将选择 **Keep current**。
+* **Provider and model**：确认 AI 服务提供商，并选择你想要使用的模型。
+* **Channels**：如有需要，连接 Telegram、WhatsApp 或 Discord 等通信服务。如果你只通过 TUI 在本地控制 PiDog，可以跳过此步骤。
+* **Skills**：PiDog Skill 可稍后按下文所述安装。其他内置技能暂时可以跳过。
+* **Hooks**：如果需要命令日志和会话记忆，请启用 ``command-logger`` 和 ``session-memory``。
+* **Completion**：完成向导并启动 OpenClaw。
 
-   .. image:: /img/openclaw/model_config_open_claw.png
+.. note::
 
-13. 接下来是渠道选择。渠道指 OpenClaw 支持的通信服务，例如 Telegram、WhatsApp、Discord 等。使用方向键选择"Skip for now"选项，然后按 Enter。
+   如果在设置过程中不确定某个选项，可以向 OpenClaw 本身寻求指导。
 
-   .. image:: /img/openclaw/channel_open_claw.png
+.. note::
 
-14. 接下来，系统会提示你是否立即配置技能。选择"Yes"并按 Enter。
-
-   .. image:: /img/openclaw/config_skill_open_claw.png
-
-15. 安装你需要的技能。在以下示例中，我们选择"Skip for now"选项（按空格键选择），然后按 Enter。
-
-   .. image:: /img/openclaw/install_skill_open_claw.png
-
-
-16. 接下来是 Hooks；我们将勾选"command-logger"和"session-memory"。
-
-   .. image:: /img/openclaw/hooks2_open_claw.png
-
-
-17. 安装现已完成。选择"Hatch in TUI"并按 Enter 即可启动 OpenClaw。
-
-   .. image:: /img/openclaw/hatch_open_claw.png
+   如果 OpenClaw Gateway 正在运行，设置 hook 可能会被阻止。OpenClaw 通常会提示你停止网关、设置 hook，然后重启网关。启用 ``session-memory`` hook 时，OpenClaw 可以自动完成这一流程。应用设置后，测试一条 PiDog 命令，例如向前移动。
 
 
 .. note::
@@ -176,7 +171,7 @@ PiDog Skill 是 OpenClaw 的一个扩展，让你可以通过自然语言控制 
 
       cp -r ~/pidog/pidog-control ~/.openclaw/workspace/skills/pidog-control/
 
-   .. note:: 请将 ``~/pidog-skill`` 替换为你的 PiDog 技能文件所在的实际路径。
+   .. note:: 请将 ``~/pidog/pidog-control`` 替换为你的 PiDog 技能文件所在的实际路径。
 
 3. **验证安装**，检查技能文件：
 
@@ -192,6 +187,10 @@ PiDog Skill 是 OpenClaw 的一个扩展，让你可以通过自然语言控制 
 ------------------------------
 
 在 OpenClaw 中使用该技能之前，建议先在终端中测试基本功能。
+
+.. important::
+
+   以下命令中的所有路径均为示例。运行命令前，请将 ``~/.openclaw/workspace/skills/pidog-control/`` 以及其他任何文件路径（包括音频文件路径）替换为你系统中的实际路径。
 
 **第 1 步：检查 PiDog 状态**
 

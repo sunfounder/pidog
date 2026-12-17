@@ -178,7 +178,7 @@ Q11：为什么我的摄像头不工作？
 
 * 确保摄像头排线**牢固插入** CSI 接口，黑色锁扣已扣紧。
 * 在插拔摄像头之前，请**关闭** Raspberry Pi 电源，以免损坏。
-* 使用 ``libcamera-hello`` 或 ``raspistill`` 测试摄像头，确认图像输出正常。
+* 使用 ``rpicam-hello`` 测试摄像头，确认图像输出正常。在较旧的 Raspberry Pi OS 版本上，请改用 ``libcamera-hello`` 或 ``raspistill``。
 * 如果排线松动或安装不当，请重新插拔。
 
 ----
@@ -324,3 +324,68 @@ Q19：PiDog 如何获取电源？
 * 如果指示灯不亮，请先充电。
 
 ----
+
+.. _faq_pi_zero_piper:
+
+Q20：为什么 Piper TTS 在 Raspberry Pi Zero 上运行缓慢或失败？
+-----------------------------------------------------------------------------
+
+Raspberry Pi Zero（尤其是 Pi Zero 2W）的 CPU 和内存有限。Piper TTS 在设备上进行 AI 推理，因此在这些型号上可能导致语音合成缓慢、延迟过高或进程崩溃。
+
+对于 Raspberry Pi Zero / Zero 2W，请改用以下 TTS 选项之一：
+
+* **EdgeTTS（在线）**：语音自然，支持 100 多种语言，包括韩语（ko-KR）和日语（ja-JP）。需要联网。参见 :ref:`faq_edge_tts`。
+* **pico2wave（离线）**：使用 ``sudo apt install libttspico-utils`` 安装。轻量且快速，适合 Pi Zero。
+* **espeak（离线）**：使用 ``sudo apt install espeak`` 安装。支持多种语言；音色更机械，但 CPU 和内存占用非常低。
+
+----
+
+.. _faq_edge_tts:
+
+Q21：如何安装和使用 EdgeTTS？
+------------------------------------------------------------------
+
+EdgeTTS 是一种在线文本转语音服务，因此设备必须连接到互联网。
+
+1. 安装软件包：
+
+   .. code-block:: bash
+
+      sudo pip3 install edge-tts --break-system-packages
+
+2. 列出可用的语音：
+
+   .. code-block:: bash
+
+      edge-tts --list-voices
+
+3. 生成语音文件：
+
+   .. code-block:: bash
+
+      edge-tts --text "Hello, I am PiDog" --voice en-US-AriaNeural --write-media output.mp3
+
+   使用 ``mpg123`` 等媒体播放器播放生成的文件（``sudo apt install mpg123``）：
+
+   .. code-block:: bash
+
+      mpg123 output.mp3
+
+**在 Python 中使用 EdgeTTS**
+
+.. code-block:: python
+
+    import asyncio
+    import edge_tts
+
+    async def speak(text, voice="en-US-AriaNeural"):
+        communicate = edge_tts.Communicate(text, voice)
+        await communicate.save("output.mp3")
+        # Play output.mp3 with mpg123, ffplay, or another media player.
+
+    asyncio.run(speak("Hello, I am PiDog"))
+
+EdgeTTS 支持多种语言，例如韩语（``ko-KR-SunHiNeural``）、日语（``ja-JP-NanamiNeural``）、中文（``zh-CN-XiaoxiaoNeural``）和英语（``en-US-AriaNeural``）。语音列表可能会变化，请使用 ``edge-tts --list-voices`` 确认当前的名称。
+
+----
+
