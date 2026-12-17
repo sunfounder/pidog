@@ -15,7 +15,7 @@
 6. Hochgehoben werden
 ==============================
 
-Versuchen Sie, Ihren PiDog vom Boden zu heben, PiDog wird sich fühlen, als könnte es fliegen, und es wird in einer Superman-Pose jubeln.
+Heben Sie PiDog vom Boden an. Wenn das 6-DOF-IMU einen Zustand der Schwerelosigkeit erkennt, führt PiDog eine vordefinierte Posenfolge mit Audioausgabe aus.
 
 .. image:: img/py_6.gif
 
@@ -31,7 +31,7 @@ Versuchen Sie, Ihren PiDog vom Boden zu heben, PiDog wird sich fühlen, als kön
     sudo python3 6_be_picked_up.py
 
 Nachdem das Programm gestartet wurde, berechnet das 6-DOF-IMU-Modul ständig die Beschleunigung in vertikaler Richtung.
-Wenn PiDog in einem Zustand der Schwerelosigkeit berechnet wird, nimmt PiDog eine Superman-Pose ein und jubelt.
+Wenn PiDog in einem Zustand der Schwerelosigkeit berechnet wird, führt PiDog die vordefinierte Posenfolge aus und spielt das zugehörige Audio ab.
 Andernfalls wird angenommen, dass PiDog auf flachem Boden steht und eine Stehpose einnimmt.
 
 **Code**

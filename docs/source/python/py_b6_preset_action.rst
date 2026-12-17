@@ -51,7 +51,7 @@ Sie können die folgende Funktion aufrufen, um PiDog diese Aktionen direkt ausf�
 
 **Hier ist ein Beispiel für die Nutzung:**
 
-1. Zehn Liegestütze machen, dann auf dem Boden sitzen und süß wirken.
+1. Führen Sie zehn Liegestütz-Bewegungszyklen aus, wechseln Sie in eine sitzende Haltung und führen Sie eine vordefinierte ausdrucksstarke Bewegungssequenz aus.
 
 .. code-block:: python
 
@@ -66,7 +66,7 @@ Sie können die folgende Funktion aufrufen, um PiDog diese Aktionen direkt ausf�
         my_dog.do_action("push_up", step_count=10, speed=60)
         my_dog.wait_all_done()
         
-        # act cute
+        # Execute expressive motion sequence
         my_dog.do_action("sit", speed=60)
         my_dog.do_action("wag_tail", step_count=100,speed=90)
         my_dog.do_action("tilting_head", step_count=5, speed=20)

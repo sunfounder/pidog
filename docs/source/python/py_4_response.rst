@@ -15,14 +15,14 @@
 4. Reaktion
 ================
 
-In diesem Projekt wird PiDog auf interessante Weise mit Ihnen interagieren.
+In diesem Projekt verarbeitet PiDog Eingaben des Ultraschall-Abstandssensors und der Berührungssensoren und führt programmierbare robotische Reaktionen aus.
 
 Wenn Sie von vorne nach PiDogs Kopf greifen und ihn festhalten, wird es wachsam bellen.
 
 .. image:: img/py_4-2.gif
     :width: 430
 
-Aber wenn Sie von hinten her nach seinem Kopf greifen und ihn streicheln, wird es das sehr genießen.
+Wenn der Berührungssensor von der Rückseite des Kopfes aus aktiviert wird, führt PiDog eine vordefinierte Bewegungsreaktion aus. Dieses Beispiel demonstriert die Verarbeitung von Berührungssensor-Eingaben und ereignisgesteuerte Robotiksteuerung.
 
 .. raw:: html
 

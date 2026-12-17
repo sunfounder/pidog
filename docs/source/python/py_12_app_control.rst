@@ -12,10 +12,10 @@
 
     👉 Sind Sie bereit, mit uns zu erkunden und zu erschaffen? Klicken Sie auf [|link_sf_facebook|] und treten Sie heute bei!
 
-12. PiDog mit der APP spielen
-================================
+12. PiDog mit der App steuern
+==============================
 
-In diesem Beispiel verwenden wir die SunFounder Controller APP, um PiDog zu steuern.
+In dieser Lektion erfahren Sie, wie Sie die **SunFounder Controller App** verwenden, um PiDog über eine benutzerdefinierte Bedienoberfläche fernzusteuern.
 
 .. raw:: html
 

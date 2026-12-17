@@ -13,11 +13,10 @@
     👉 Sind Sie bereit, mit uns zu erkunden und zu erschaffen? Klicken Sie auf [|link_sf_facebook|] und treten Sie heute bei!
 
 
-3. Spaßige Python-Projekte
-============================
+3. Python-Projekte für die Robotikentwicklung
+=================================================
 
-Hier tauchen wir in eine aufregende Auswahl von Projekten ein, die die Vielseitigkeit und Fähigkeiten des PiDog demonstrieren. 
-Von den Grundlagen des Einrichtens einer Weckroutine in :ref:`py_wake_up` bis zur fortgeschrittenen Dynamik des Ballverfolgens in :ref:`py_ball_track` bietet jedes Projekt einen einzigartigen Einblick in die Welt der Python-Programmierung für Robotik. Ob Sie Ihren PiDog dazu bringen möchten, ein Gebiet zu patrouillieren, auf Befehle zu reagieren, Liegestütze auszuführen oder sogar auf Befehl zu heulen, es gibt ein Projekt, das auf Sie zugeschnitten ist. Darüber hinaus bieten wir für diejenigen, die die Fähigkeiten ihres PiDog auf Computer-Schnittstellen erweitern möchten, Tutorials zur Tastatur- und App-Steuerung. Tauchen Sie ein und begeben Sie sich auf eine Entdeckungs- und Spaßreise mit diesen praktischen Python-Projekten für Ihren PiDog!
+Diese praktischen Python-Projekte demonstrieren robotische Bewegungssteuerung, Sensorintegration, Computer Vision und Fernsteuerung. Nutzer können die Beispielprogramme ändern, um ihre eigenen Robotikanwendungen zu entwickeln und zu testen.
 
 
 .. toctree::

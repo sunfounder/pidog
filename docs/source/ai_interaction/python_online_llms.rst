@@ -14,8 +14,8 @@
 
 .. _py_online_llm:
 
-18. Verbindung zu Online-LLMs herstellen
-========================================
+18. Online-LLM-Integration
+================================
 
 In dieser Lektion lernst du, wie du deinen Pidog (oder Raspberry Pi) mit verschiedenen **Online-LLMs (Large Language Models)** verbindest.  
 Jeder Anbieter erfordert einen API-Schlüssel und bietet unterschiedliche Modelle zur Auswahl an.
@@ -34,6 +34,23 @@ Bevor du beginnst
 Stelle sicher, dass du Folgendes abgeschlossen hast:
 
 * :ref:`install_all_modules` — Installiere die Module ``robot-hat``, ``vilib``, ``pidog`` und führe dann das Skript ``i2samp.sh`` aus.
+
+
+Anforderungen an KI-Dienste Dritter
+-----------------------------------
+
+Die Online-LLM-Integration erfordert, dass der Nutzer einen kompatiblen KI-Dienst eines Drittanbieters konfiguriert.
+
+Je nach ausgewähltem Anbieter müssen Nutzer möglicherweise:
+
+* Ein Dienstkonto eines Drittanbieters registrieren.
+* API-Anmeldedaten beschaffen und konfigurieren.
+* Ein kompatibles KI-Modell auswählen.
+* Die erforderlichen Softwareabhängigkeiten installieren.
+* Die Netzwerkkonnektivität konfigurieren.
+* Die entsprechende Python-Anwendung ausführen und testen.
+
+Nutzer müssen die geltenden Nutzungsbedingungen, Altersanforderungen, Datenschutzrichtlinien und Nutzungsbeschränkungen des jeweiligen Dienstanbieters einhalten.
 
 OpenAI
 ------

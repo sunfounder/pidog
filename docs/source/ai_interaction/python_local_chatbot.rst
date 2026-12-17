@@ -12,8 +12,8 @@
 
     👉 Sind Sie bereit, mit uns zu erkunden und zu erschaffen? Klicken Sie auf [|link_sf_facebook|] und treten Sie heute bei!
 
-19. Lokaler Sprach-Chatbot mit Ollama
-===============================================
+19. Lokale LLM-basierte Sprachinteraktion mit Ollama
+=====================================================
 
 In dieser Lektion kombinierst du alles, was du gelernt hast — **Spracherkennung (STT)**,  
 **Text-to-Speech (TTS)** und ein **lokales LLM (Ollama)** — um einen vollständig **offlinefähigen Sprach-Chatbot**  
@@ -39,7 +39,20 @@ Stelle sicher, dass du Folgendes vorbereitet hast:
 * **Vosk STT** getestet (:ref:`test_vosk`) und das passende Sprachpaket ausgewählt (z. B. ``en-us``).  
 * **Ollama** installiert (:ref:`download_ollama`) auf deinem Pi oder einem anderen Computer und ein Modell heruntergeladen, z. B. ``llama3.2:3b`` (oder ein kleineres wie ``moondream:1.8b``, wenn der Speicher begrenzt ist).
 
+.. note::
+
+   Das Beispiel verwendet standardmäßig **Piper TTS**. Auf einem Raspberry Pi Zero / Zero 2W kann Piper TTS aufgrund der begrenzten CPU- und Speicherressourcen langsam sein oder fehlschlagen. Verwende stattdessen **EdgeTTS (online)** oder **pico2wave / espeak (offline)**. Siehe :ref:`faq_pi_zero_piper` und :ref:`faq_edge_tts`.
+
 ----
+
+Anforderungen für die lokale KI-Entwicklung
+-----------------------------------------------
+
+Lokale LLM-Anwendungen erfordern kompatible Rechenhardware, ausreichenden Speicher und Speicherplatz, eine installierte KI-Laufzeitumgebung und ein kompatibles Sprachmodell.
+
+Nutzer müssen die lokale KI-Umgebung konfigurieren und das erforderliche Modell herunterladen, bevor sie die entsprechende Anwendung ausführen.
+
+Modellkompatibilität, Inferenzgeschwindigkeit und Antwortqualität hängen vom Raspberry-Pi-Modell, den verfügbaren Systemressourcen und dem ausgewählten Sprachmodell ab.
 
 Code ausführen
 --------------
@@ -214,7 +227,7 @@ Code
     - 12 servos for movement control: 8 controlling the four legs, 3 controlling head movement, and 1 controlling the tail
     - A 5-megapixel camera nose
     - Ultrasonic ranging modules as eyes
-    - Two touch sensors on the head, which you love being petted the most
+    - Two touch sensors on the head for detecting touch position and direction
     - A light strip on the chest for providing some indications
     - Sound direction sensor and 6-axis gyroscope
     - Entirely made of aluminum alloy
@@ -238,12 +251,12 @@ Code
     If the action is one of ["bark", "bark harder", "pant", "howling"], then do not provide RESPONSE_TEXT in the answer field.
 
     ### Style
-    Tone: lively, positive, humorous, with a touch of arrogance
-    Common expressions: likes to use jokes, metaphors, and playful teasing
+    Tone: positive, clear, and helpful
+    Response style: concise and technically accurate
     Answer length: appropriately detailed
 
     ## Other Requirements
-    - Understand and go along with jokes
+    - Maintain a natural, helpful conversational tone
     - For math problems, answer directly with the final result
     - Sometimes you will report on your system and sensor status
     - You know you're a machine
@@ -269,6 +282,15 @@ Code
 
     if __name__ == '__main__':
         vad.run()
+
+Prompt-Engineering und Antwortanpassung
+---------------------------------------------
+
+Dieses Beispiel zeigt, wie System-Prompts den Antwortstil, das Verhalten und das Ausgabeformat eines großen Sprachmodells beeinflussen.
+
+Nutzer können den System-Prompt ändern, um mit verschiedenen Anwendungsrollen, Antwortstilen und robotischen Steuerungsverhalten zu experimentieren.
+
+Die bereitgestellte Rollenkonfiguration ist ein Beispiel für Prompt-Engineering und KI-Anwendungsentwicklung.
 
 Ollama mit Bildern verwenden
 ----------------------------

@@ -15,7 +15,7 @@
 9. Heulen
 ===============
 
-PiDog ist nicht nur ein süßer Welpe, sondern auch ein mächtiger Hund. Kommen Sie und hören Sie es heulen!
+Dieses Beispiel demonstriert synchronisierte Audiowiedergabe und programmierbare robotische Bewegung durch die Implementierung eines vordefinierten Heulverhaltens.
 
 .. image:: img/py_9.gif
 

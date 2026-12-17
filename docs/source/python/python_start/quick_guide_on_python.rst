@@ -14,8 +14,8 @@
 
 .. _quick_guide_python:
 
-1. Schnelleinführung in Python
-======================================
+1. Raspberry Pi & Python-Entwicklungsumgebung
+====================================================
 
 Dieser Abschnitt soll Ihnen beibringen, wie Sie das Raspberry Pi OS installieren, WLAN für Raspberry Pi konfigurieren, Fernzugriff auf Raspberry Pi herstellen und den entsprechenden Code ausführen.
 

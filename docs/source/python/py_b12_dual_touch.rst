@@ -13,10 +13,10 @@
     👉 Sind Sie bereit, mit uns zu erkunden und zu erschaffen? Klicken Sie auf [|link_sf_facebook|] und treten Sie heute bei!
 
 
-12. Streicheln Sie den Kopf des PiDog
-=================================================
+12. Eingabe durch doppelte Berührungssensoren
+===============================================
 
-Der Touch-Schalter am Kopf des PiDog kann erkennen, wie Sie ihn berühren. Sie können die folgenden Funktionen aufrufen, um ihn zu verwenden.
+Der Berührungsschalter am Kopf des PiDog erkennt Berührungsposition und -richtung. Verwenden Sie die folgende Funktion, um seinen Zustand zu lesen.
 
 .. code-block:: python
 
@@ -24,7 +24,7 @@ Der Touch-Schalter am Kopf des PiDog kann erkennen, wie Sie ihn berühren. Sie k
 
 * Berühren Sie das Modul von links nach rechts (von vorne nach hinten für die Ausrichtung des PiDog), es wird ``"LS"`` zurückgeben.
 * Berühren Sie das Modul von rechts nach links, es wird ``"RS"`` zurückgeben.
-* Berühren Sie das Modul, wenn die linke Seite des Moduls berührt wird, wird es ``"L"`` zurückgeben.
+* Wenn die linke Seite des Moduls berührt wird, wird es ``"L"`` zurückgeben.
 * Wenn die rechte Seite des Moduls berührt wird, wird es ``"R"`` zurückgeben.
 * Wenn das Modul nicht berührt wird, wird es ``"N"`` zurückgeben.
 

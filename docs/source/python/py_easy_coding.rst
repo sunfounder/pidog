@@ -13,8 +13,8 @@
     👉 Sind Sie bereit, mit uns zu erkunden und zu erschaffen? Klicken Sie auf [|link_sf_facebook|] und treten Sie heute bei!
 
 
-4. Einfaches Codieren
-========================
+4. Grundlagen der Robotikprogrammierung
+========================================
 Hier tauchen wir in verschiedene Funktionen ein, zerlegen sie für ein umfassendes Verständnis. 
 Jedes Unterthema ist einer bestimmten Funktion gewidmet, um Ihnen das Verstehen und Implementieren zu erleichtern. 
 Ob das Initiieren von Parametern, die Steuerung bestimmter Bewegungen oder die Integration sensorischer Eingaben betrifft, wir haben alles abgedeckt. 

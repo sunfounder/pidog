@@ -14,19 +14,30 @@
 
 .. _ai_voice_assistant_robot:
 
-20. KI-Sprachassistent-Hund
-===========================
+20. Entwicklung eines KI-Sprachassistenten
+==============================================
 
-In dieser Lektion verwandelst du deinen Pidog in einen **KI-gestützten Sprachassistenten-Hund** 🐶.  
-Der Roboter kann auf deine Stimme reagieren, verstehen, was du sagst, mit Persönlichkeit antworten  
-und seine „Gefühle“ durch Bewegungen, Gesten und LED-Lichteffekte ausdrücken.
+In dieser Lektion wird gezeigt, wie man einen **KI-Sprachassistenten** in PiDog integriert.
+Der Roboter kann auf Sprachbefehle reagieren, Sprache mit STT verarbeiten, Antworten mit einem LLM generieren, über TTS sprechen
+und programmierbare Bewegungen, Gesten und LED-Lichteffekte ausführen.
 
-Du wirst einen **voll interaktiven Robotergefährten** bauen mit:
+In diesem Projekt entwickeln Nutzer eine interaktive KI-Robotikanwendung durch die Integration großer Sprachmodelle, Spracherkennung, Sprachsynthese und programmierbarer robotischer Bewegungssteuerung. Die Anwendung verwendet:
 
 * **LLM**: Large Language Model (z. B. OpenAI GPT oder Doubao) für natürliche Konversation.  
 * **STT**: Speech-to-Text für Spracherkennung.  
 * **TTS**: Text-to-Speech für ausdrucksstarke Sprachausgabe.  
 * **Sensoren + Aktionen**: Ultraschallsensorik, Kamerasicht (optional), Berührungssensoren und eingebaute ausdrucksstarke Bewegungen.
+
+KI-Sprachinteraktion und Datenverarbeitung
+----------------------------------------------
+
+Dieses Projekt demonstriert die Integration von Spracherkennung, großen Sprachmodellen, Sprachsynthese und robotischer Aktionssteuerung.
+
+Je nach gewählter Konfiguration können Sprach-, Text- und Bildeingaben lokal verarbeitet oder an KI-Dienste Dritter übertragen werden.
+
+Generative KI-Antworten können variieren und ungenaue oder unangemessene Inhalte enthalten. Nutzer sind dafür verantwortlich, die Datenverarbeitungspraktiken des ausgewählten KI-Dienstes zu prüfen, die Anwendung entsprechend zu konfigurieren und ihre Ausgaben vor dem Einsatz zu bewerten.
+
+Dieses Projekt ist für technische Entwicklung und Experimente durch die vom Hersteller vorgesehene Nutzergruppe gedacht.
 
 ----
 
@@ -45,6 +56,10 @@ Du solltest bereits haben:
 * Ein funktionierendes **Mikrofon** und **Lautsprecher** an deinem Pidog.  
 * Einen **gültigen API-Schlüssel**, der in ``secret.py`` gespeichert ist.  
 * Eine stabile Netzwerkverbindung (eine **Kabelverbindung** wird für bessere Stabilität empfohlen).
+
+.. note::
+
+   Das Beispiel verwendet standardmäßig **Piper TTS**. Auf einem Raspberry Pi Zero / Zero 2W kann Piper TTS aufgrund der begrenzten CPU- und Speicherressourcen langsam sein oder fehlschlagen. Verwende stattdessen **EdgeTTS (online)** oder **pico2wave / espeak (offline)**. Siehe :ref:`faq_pi_zero_piper` und :ref:`faq_edge_tts`.
 
 ----
 

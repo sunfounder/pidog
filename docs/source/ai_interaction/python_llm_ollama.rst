@@ -12,8 +12,8 @@
 
     👉 Sind Sie bereit, mit uns zu erkunden und zu erschaffen? Klicken Sie auf [|link_sf_facebook|] und treten Sie heute bei!
 
-17. Textgespräche mit Ollama
-============================
+17. Lokale LLM-Textinteraktion mit Ollama
+==============================================
 
 In dieser Lektion lernst du, wie du **Ollama** verwendest – ein Tool zum lokalen Ausführen großer Sprach- und Vision-Modelle.  
 Wir zeigen dir, wie du Ollama installierst, ein Modell herunterlädst und Pidog damit verbindest.
@@ -24,6 +24,15 @@ Bevor du beginnst
 Stelle sicher, dass du Folgendes abgeschlossen hast:
 
 * :ref:`install_all_modules` — Installiere die Module ``robot-hat``, ``vilib``, ``Pidog`` und führe dann das Skript ``i2samp.sh`` aus.
+
+Anforderungen für die lokale KI-Entwicklung
+-----------------------------------------------
+
+Lokale LLM-Anwendungen erfordern kompatible Rechenhardware, ausreichenden Speicher und Speicherplatz, eine installierte KI-Laufzeitumgebung und ein kompatibles Sprachmodell.
+
+Nutzer müssen die lokale KI-Umgebung konfigurieren und das erforderliche Modell herunterladen, bevor sie die entsprechende Anwendung ausführen.
+
+Modellkompatibilität, Inferenzgeschwindigkeit und Antwortqualität hängen vom Raspberry-Pi-Modell, den verfügbaren Systemressourcen und dem ausgewählten Sprachmodell ab.
 
 .. _download_ollama:
 

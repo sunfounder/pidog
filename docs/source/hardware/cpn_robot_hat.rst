@@ -32,8 +32,7 @@ ein I2S-Audiomodul sowie einen Monolautsprecher.
 Darüber hinaus werden die GPIO-Pins des Raspberry Pi herausgeführt.
 
 Zum Lieferumfang gehört außerdem ein Lautsprecher, 
-der zur Wiedergabe von Hintergrundmusik, Soundeffekten oder zur Realisierung von TTS-Funktionen genutzt werden kann, 
-um Ihr Projekt noch interessanter zu gestalten.
+der zur Wiedergabe von Hintergrundmusik und Soundeffekten sowie zur Realisierung von TTS-Funktionen genutzt werden kann.
 
 Die Platine akzeptiert eine Spannungsversorgung von 7–12 V und verfügt über zwei Batterieanzeigen, 
 eine Ladeanzeige sowie eine Betriebsanzeige. 

@@ -15,7 +15,7 @@
 9. PiDog RGB-Streifen
 ========================
 
-PiDog hat einen RGB-Streifen auf seiner Brust, den PiDog verwenden kann, um Emotionen auszudrücken.
+PiDog hat einen RGB-Streifen auf seiner Brust, den PiDog verwenden kann, um ausdrucksstarke Verhaltensweisen zu simulieren.
 
 Sie können die folgende Funktion aufrufen, um ihn zu steuern.
 

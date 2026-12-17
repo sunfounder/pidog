@@ -15,7 +15,7 @@
 11. PiDog mit Tastatur steuern
 ======================================
 
-In diesem Beispiel werden wir die Tastatur verwenden, um PiDog zu steuern. Sie können diese Tasten im Terminal drücken, um es handeln zu lassen.
+In diesem Beispiel verwenden wir die Tastatur, um PiDog zu steuern. Sie können die folgenden Tasten im Terminal drücken, um die entsprechenden Aktionen auszuführen.
 
 .. list-table:: 
     :widths: 25 50 25 50 25 50

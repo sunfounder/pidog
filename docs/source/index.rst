@@ -13,14 +13,15 @@
     👉 Sind Sie bereit, mit uns zu erkunden und zu erschaffen? Klicken Sie auf [|link_sf_facebook|] und treten Sie heute bei!
 
 
-SunFounder Raspberry Pi Robot - |link_Pi_Dog|
-=============================================
+SunFounder PiDog – KI-Robotik-Entwicklungskit für Raspberry Pi
+======================================================================
 
 * |link_PiDog|
 
 .. image:: img/pidog.jpg
     :width: 300
     :align: center
+    :alt: SunFounder PiDog KI-Robotik-Entwicklungskit
 
 Vielen Dank, dass Sie sich für unseren |link_Pi_Dog| entschieden haben.
 
@@ -34,56 +35,48 @@ Vielen Dank, dass Sie sich für unseren |link_Pi_Dog| entschieden haben.
         * |link_es_tutorials|
         * |link_it_tutorials|
         * |link_zh_tutorials|
-    
+
     Bitte klicken Sie auf die entsprechenden Links, um das Dokument in Ihrer bevorzugten Sprache zu öffnen.
 
+PiDog ist ein programmierbares, vierbeiniges KI-Robotik-Entwicklungskit auf Basis der Raspberry-Pi-Plattform, das für Maker, Entwickler, Ingenieure, Pädagogen und fortgeschrittene Technologielernende ab 16 Jahren entwickelt wurde.
 
-PiDog ist ein Raspberry Pi Haustierroboter mit einer Aluminiumlegierungstruktur. Er kann sich als mechanisches Haustier verhalten, Ihnen Niedlichkeit zeigen und mit Ihnen interagieren.
+Ausgestattet mit einer Aluminiumlegierungsstruktur, 12 Metallgetriebeservomotoren, einer Robot-HAT-Erweiterungsplatine, einem Kameramodul und mehreren Sensoren bietet PiDog eine erweiterbare Plattform für Robotik-Engineering und die Entwicklung eingebetteter Systeme.
 
-Er ist mit einem Kameramodul ausgestattet, das Farberkennung, Gesichtserkennung und andere Projekte durchführen kann;
-12 Metallgetriebeservos unterstützen ihn beim Gehen, Stehen, Sitzen, Kopfschütteln und Posen in verschiedenen Posen;
-Das Ultraschallmodul auf dem Kopf ermöglicht ihm die schnelle Erkennung von Hindernissen im Voraus;
-Besondere Berührungssensoren ermöglichen es ihm, auf Ihre Berührung zu reagieren;
-Das Lichtbrett auf der Brust kann bunte Lichteffekte erzeugen, und mit dem mit dem Robot HAT ausgestatteten Lautsprecher kann PiDog Emotionen wie Freude und Aufregung ausdrücken.
-Darüber hinaus ist PiDog auch mit einem Soundrichtungssensor und einem 6-DOF-IMU-Modul ausgestattet, um komplexere und interessantere Anwendungsszenarien zu realisieren.
+Es ist für Robotikentwicklung, technische Bildung, KI-Experimente und Ingenieuranwendungen gedacht. Ein Raspberry Pi Einplatinencomputer ist erforderlich und nicht im Lieferumfang enthalten; Montage und Softwareeinrichtung sind vor der Inbetriebnahme erforderlich.
 
+Produktversionen
+----------------
 
-Wenn Sie Fragen haben, senden Sie bitte eine E-Mail an service@sunfounder.com, und wir werden so schnell wie möglich antworten.
+**V2-Version**
 
-Das Produkt ist in zwei Ausführungen erhältlich: Standard und V2.
+.. figure:: img/pidog_v2_box.png
+    :width: 500
+    :align: center
+    :alt: PiDog V2-Version - KI-Robotik-Entwicklungskit für Raspberry Pi. Für Personen ab 16 Jahren. Raspberry Pi nicht enthalten.
 
+    PiDog V2-Version. Für Personen ab 16 Jahren. Raspberry Pi nicht enthalten.
 
-**Standard Version**
+Kompatibel mit Raspberry Pi 3/4/5 und Zero 2W.
 
+**Standard-Version**
 
-    .. image:: img/pidog_v1_box.png
-     :width: 500
+.. figure:: img/pidog_v1_box.png
+    :width: 500
+    :align: center
+    :alt: PiDog Standard-Version - KI-Robotik-Entwicklungskit für Raspberry Pi. Für Personen ab 16 Jahren. Raspberry Pi nicht enthalten.
 
+    PiDog Standard-Version. Für Personen ab 16 Jahren. Raspberry Pi nicht enthalten.
 
-Diese Version ist für die Kompatibilität mit den meisten Raspberry-Pi-Modellen konzipiert und bietet den vollständigen Funktionsumfang des Kits. Allerdings sind die Servomotoren und das Robot HAT nicht mit dem Raspberry Pi 5 kompatibel, wodurch die Standardversion für dieses Modell ungeeignet ist.
+Kompatibel mit Raspberry Pi 3B+/4B und Zero 2W. Nicht kompatibel mit Raspberry Pi 5.
 
- 
-**V2 Version**
-
-
-    .. image:: img/pidog_v2_box.png
-     :width: 500
-
-
-Diese überarbeitete Variante verfügt über ein aktualisiertes Robot HAT und eine angepasste Servokonfiguration, wodurch sie mit Raspberry Pi 3/4/5 und Zero 2W kompatibel ist. Die Verbesserungen ermöglichen erweiterte kreative Anwendungen auf dem Raspberry Pi 5 und gewährleisten gleichzeitig die Abwärtskompatibilität mit früheren Modellen.
-
-Wesentliche technische Unterschiede:
-
-* Hardware-Iteration: V2 überarbeitet die Servotreiber und die HAT-Schaltung, um den GPIO-Spannungsanforderungen des RPi5 gerecht zu werden
-* Modellabdeckung: Standard unterstützt RPi 3B+/4B/Zero 2W; V2 erweitert die Unterstützung um RPi5
-* Stromversorgung: V2 optimiert die Energieversorgung für den höheren Strombedarf des RPi5
+Siehe :ref:`product_overview` für den Verwendungszweck, die detaillierten technischen Spezifikationen, den Lieferumfang und den Entwicklungs-Workflow.
 
 **Inhalt**
 
 .. toctree::
     :maxdepth: 2
 
-    About This Kit <self>
+    product_overview
     assemble_video
     python/play_with_python
     ai_interaction/ai_interaction
@@ -95,4 +88,3 @@ Copyright-note
 --------------------------
 
 Alle Inhalte, einschließlich, aber nicht beschränkt auf Texte, Bilder und Code, in diesem Handbuch gehören der SunFounder Company. Sie sollten es nur für persönliche Studien, Untersuchungen, zur Freude oder für andere nichtkommerzielle oder gemeinnützige Zwecke verwenden, gemäß den entsprechenden Vorschriften und Urheberrechtsbestimmungen, ohne die rechtlichen Rechte des Autors und der relevanten Rechteinhaber zu verletzen. Für Einzelpersonen oder Organisationen, die diese ohne Genehmigung für kommerziellen Gewinn verwenden, behält sich das Unternehmen das Recht vor, rechtliche Schritte einzuleiten.
-

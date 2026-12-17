@@ -21,6 +21,10 @@ Jetzt sehen wir uns zwei leistungsstärkere Optionen an: **Piper** (offline, auf
 * **Piper**: Eine lokale TTS-Engine, die offline auf dem Raspberry Pi läuft.  
 * **OpenAI TTS**: Ein Online-Dienst, der sehr natürliche, menschlich klingende Stimmen erzeugt.
 
+.. note::
+
+   Piper TTS läuft auf dem Gerät und benötigt mehr CPU und Speicher als espeak oder pico2wave. Auf einem Raspberry Pi Zero / Zero 2W kann es langsam sein oder fehlschlagen; verwende stattdessen EdgeTTS (online) oder pico2wave / espeak (offline). Siehe :ref:`faq_pi_zero_piper` und :ref:`faq_edge_tts`.
+
 Bevor du beginnst
 -----------------
 

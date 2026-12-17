@@ -14,8 +14,8 @@
 
 .. _play_python:
 
-Mit Python spielen
-====================
+Python-Robotikprogrammierung
+===============================
 
 Wenn Sie in Python programmieren möchten,
 müssen Sie einige grundlegende Python-Programmierfähigkeiten und Grundkenntnisse über den Raspberry Pi erlernen.
@@ -41,13 +41,13 @@ Sobald die Montage abgeschlossen ist, müssen Sie den PiDog kalibrieren, um zu v
 
 ..     auto_run_app
 
-Sie können auch erreichen, dass PiDog die folgenden Projekteffekte erzielt.
+Die folgenden Projekte demonstrieren programmierbare Roboterverhaltensweisen.
 
 .. toctree::
 
     py_fun_project
     
-Dann möchten Sie vielleicht seine Grundfunktionen beherrschen oder einige unterhaltsame Beispiele schreiben.
+Nutzer können weiter die zentralen Robotik-Steuerungsfunktionen erkunden und eigene Python-Anwendungen mit den bereitgestellten Softwarebibliotheken entwickeln.
 
 Wenn Sie mit Python-Programmierung vertraut sind, finden Sie Beispiele für die Grundfunktionen von PiDog im Verzeichnis ``~/pidog/basic_examples``.
 

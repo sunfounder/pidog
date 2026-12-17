@@ -2,24 +2,35 @@
 
 .. start_using_pidog
 
-21. Verwenden von OpenClaw zur Steuerung von PiDog
-==========================================================================
+21. OpenClaw KI-Agenten-Integration & Robotiksteuerung
+============================================================
 
 **Was ist OpenClaw?**
 
-Stellen Sie es sich als eine erweiterte Version von ChatGPT vor. Während traditionelle Chatbots nur sprechen (Text generieren) können, kann OpenClaw handeln. Es versteht Ihre Anweisungen in natürlicher Sprache und kann tatsächlich Operationen auf Ihrem Computer ausführen, wie z. B. Befehle ausführen, Dateien verwalten und verschiedene Werkzeuge aufrufen.
+OpenClaw ist ein KI-Agenten-Framework, das Anweisungen in natürlicher Sprache interpretiert und Aktionen auf einem Computer ausführt, wie z. B. das Ausführen von Befehlen, das Verwalten von Dateien und das Aufrufen von Werkzeugen.
 
-Hier sind einige fantastische Anwendungsszenarien:
+Typische Anwendungsszenarien sind:
 
 * **Persönlicher Allround-Assistent:** Lassen Sie es Ihnen helfen, Ihren Zeitplan zu verwalten, Erinnerungen zu setzen und Aufgaben zu verfolgen. Sie müssen es ihm nur in einer Chat-App (wie Telegram, WhatsApp) sagen, und es wird sich erinnern und ausführen.
 * **Automatisierungs-„Kleber“:** Es kann als Bindeglied für Ihre verschiedenen Dienste fungieren. Sie können es zum Beispiel eine Website auf Preisänderungen überwachen lassen. Sobald ein Preisverfall erkannt wird, kann es automatisch einen n8n-Automatisierungs-Workflow auslösen, um Ihnen eine E-Mail-Benachrichtigung zu senden.
 * **Dedizierter Entwicklungsassistent:** Lassen Sie es Ihnen bei der Verwaltung von Servern, dem Ausführen von Skripten und dem Überprüfen von Protokollen helfen. Sie können einfach sagen: „Überprüfe die Systemauslastung für mich“, und es kann per SSH auf Ihren Server zugreifen, den Befehl ausführen und die Ergebnisse zurückliefern.
-* **Hardware-„Spielkamerad“:** Dies ist ein sehr interessanter Anwendungsfall. Sie können OpenClaw Hardware steuern lassen, die an einen Raspberry Pi angeschlossen ist. Ein Entwickler hat es zum Beispiel verwendet, um einen Roboter-Staubsauger mit einem mechanischen Arm zu steuern, oder es sogar dazu gebracht, Renndaten zu analysieren und auf einem LED-Bildschirm anzuzeigen. Das offizielle Raspberry Pi-Team hat es sogar verwendet, um eine automatische Fotobox für eine Hochzeit zu bauen – nur durch Konversation, ohne eine einzige Zeile Code zu schreiben!
+* **Hardware-Steuerung:** OpenClaw kann Hardware steuern, die an einen Raspberry Pi angeschlossen ist. Ein Entwickler hat es zum Beispiel verwendet, um einen Roboter-Staubsauger mit einem mechanischen Arm zu steuern oder Renndaten zu analysieren und auf einem LED-Bildschirm anzuzeigen. Das offizielle Raspberry Pi-Team hat es auch verwendet, um eine automatische Fotobox für eine Hochzeit durch Konversation zu bauen, ohne Code zu schreiben.
 
 
 .. important::
 
    Der Raspberry Pi Zero 2W hat nur 512 MB RAM, während OpenClaw mindestens 1 GB benötigt. Daher kann es nicht richtig laufen. Ein Raspberry Pi 4/5 oder höher wird empfohlen.
+
+OpenClaw KI-Agenten-Entwicklung
+-----------------------------------
+
+Dieses Projekt demonstriert die Integration von OpenClaw in die PiDog-Robotikplattform.
+
+Nutzer konfigurieren die KI-Agenten-Umgebung, verbinden ein kompatibles Sprachmodell und integrieren den Agenten in die PiDog-Robotiksteuerungsschnittstelle.
+
+Das Projekt ermöglicht Experimente mit Befehlen in natürlicher Sprache, KI-Agenten-Workflows, Hardwareinteraktion und programmierbaren robotischen Aktionen.
+
+Nutzer sollten vor der Inbetriebnahme die Berechtigungen des Agenten und die verfügbaren Hardwaresteuerungsfunktionen prüfen.
 
 Quick Start OpenClaw
 ------------------------------
@@ -58,10 +69,6 @@ Wenn Sie die Leistungsfähigkeit von OpenClaw so schnell wie möglich erleben m�
 
     .. image:: /img/openclaw/paste_api_key_open_claw.png
 
-.. |link_openai_platform| raw:: html
-
-    <a href="https://platform.openai.com/settings/organization/api-keys" target="_blank">OpenAI Platform</a>
-
 8.  Gehen Sie zu |link_openai_platform| und melden Sie sich an. Klicken Sie auf der Seite **API keys** auf **Create new secret key**.
 
     .. image:: /img/openclaw/llm_openai_create.png
@@ -74,33 +81,23 @@ Wenn Sie die Leistungsfähigkeit von OpenClaw so schnell wie möglich erleben m�
 
     .. image:: /img/openclaw/llm_openai_copy.png
 
-11. Fügen Sie den Schlüssel in die OpenClaw-Konfiguration ein.
+11. Fügen Sie den API-Schlüssel in die OpenClaw-Konfiguration ein.
 
-    .. image:: /img/openclaw/paste_api_key_enter_open_claw.png
+Nachdem der API-Schlüssel akzeptiert wurde, schließen Sie die restliche Einrichtung in der OpenClaw-GUI ab. Die genauen Bezeichnungen können sich zwischen OpenClaw-Versionen ändern; verwenden Sie die folgende Liste als Konfigurations-Checkliste:
 
-12. Wählen Sie das Model aus, das Sie verwenden möchten. In diesem Beispiel verwenden wir **Keep current**.
+* **Anbieter und Modell**: Bestätigen Sie den KI-Anbieter und wählen Sie das gewünschte Modell aus.
+* **Kanäle**: Verbinden Sie bei Bedarf Kommunikationsdienste wie Telegram, WhatsApp oder Discord. Wenn Sie PiDog nur lokal über die TUI steuern, können Sie diesen Schritt überspringen.
+* **Skills**: Der PiDog Skill kann später wie unten beschrieben installiert werden. Zusätzliche integrierte Skills können vorerst übersprungen werden.
+* **Hooks**: Aktivieren Sie ``command-logger`` und ``session-memory``, wenn Sie Befehlsprotokollierung und Sitzungsgedächtnis benötigen.
+* **Abschluss**: Schließen Sie den Assistenten ab und starten Sie OpenClaw.
 
-    .. image:: /img/openclaw/model_config_open_claw.png
+.. note::
 
-13. Als Nächstes folgt die Kanalauswahl. Kanäle beziehen sich auf die von OpenClaw unterstützten Kommunikationsdienste, wie Telegram, WhatsApp, Discord und mehr. Verwenden Sie die Abwärtspfeiltaste, um die Option „Skip for now“ auszuwählen, und drücken Sie dann die Eingabetaste.
+   Wenn Sie sich bei einer Option während der Einrichtung unsicher sind, können Sie OpenClaw selbst um Hilfe bitten.
 
-    .. image:: /img/openclaw/channel_open_claw.png
+.. note::
 
-14. Als Nächstes werden Sie gefragt, ob Sie sofort Fähigkeiten (Skills) konfigurieren möchten. Wählen Sie „Yes“ und drücken Sie die Eingabetaste.
-
-    .. image:: /img/openclaw/config_skill_open_claw.png
-
-15. Installieren Sie die benötigten Fähigkeiten. Im folgenden Beispiel wählen wir die Option „Skip for now“ (Leertaste zum Auswählen) und drücken dann die Eingabetaste.
-
-    .. image:: /img/openclaw/install_skill_open_claw.png
-
-16. Als Nächstes kommen Hooks; wir werden „command-logger“ und „session-memory“ auswählen.
-
-    .. image:: /img/openclaw/hooks2_open_claw.png
-
-17. Die Installation ist nun abgeschlossen. Sie können OpenClaw starten, indem Sie „Hatch in TUI“ auswählen und die Eingabetaste drücken.
-
-   .. image:: /img/openclaw/hatch_open_claw.png
+   Wenn das OpenClaw Gateway läuft, kann das Setzen eines Hooks blockiert werden. OpenClaw fordert Sie normalerweise dazu auf, das Gateway zu stoppen, den Hook zu setzen und das Gateway neu zu starten. Beim Aktivieren des ``session-memory``-Hooks kann OpenClaw diese Abfolge automatisch übernehmen. Testen Sie nach dem Anwenden der Einstellungen einen PiDog-Befehl wie das Vorwärtsgehen.
 
 .. note:: 
 
@@ -170,7 +167,7 @@ Befolgen Sie diese Schritte, um PiDog Skill für OpenClaw zu installieren:
 
       cp -r ~/pidog/pidog-control ~/.openclaw/workspace/skills/pidog-control/
 
-   .. note:: Ersetzen Sie ``~/pidog-skill`` durch den tatsächlichen Pfad, in dem sich Ihre PiDog-Skill-Dateien befinden.
+   .. note:: Ersetzen Sie ``~/pidog/pidog-control`` durch den tatsächlichen Pfad, in dem sich Ihre PiDog-Skill-Dateien befinden.
 
 3.  **Überprüfen Sie die Installation**, indem Sie die Skill-Dateien auflisten:
 
@@ -186,6 +183,10 @@ Testen von PiDog Skill
 ------------------------------
 
 Bevor Sie den Skill mit OpenClaw verwenden, wird empfohlen, die grundlegende Funktionalität direkt vom Terminal aus zu testen.
+
+.. important::
+
+   Alle Pfade in den folgenden Befehlen sind Beispiele. Ersetzen Sie ``~/.openclaw/workspace/skills/pidog-control/`` und jeden anderen Dateipfad (einschließlich Sound-Dateipfaden) durch die tatsächlichen Pfade auf Ihrem System, bevor Sie die Befehle ausführen.
 
 **Schritt 1: PiDog-Status prüfen**
 
