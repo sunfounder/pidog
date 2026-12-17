@@ -12,8 +12,8 @@
 
     👉 Prêt à explorer et à créer avec nous ? Cliquez sur [|link_sf_facebook|] et rejoignez-nous dès aujourd'hui !
 
-4. Programmation Simplifiée
-==============================
+4. Fondamentaux de la programmation robotique
+==============================================
 
 Dans cette section, nous explorons en détail les différentes fonctions, les 
 décomposant pour une compréhension approfondie. Chaque sous-thème est consacré 

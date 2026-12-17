@@ -15,7 +15,7 @@
 9. Hurlement
 ================
 
-PiDog n'est pas seulement un adorable chiot, c'est aussi un chien vigoureux. Venez l'entendre hurler !
+Cet exemple illustre la lecture audio synchronisée et le mouvement robotique programmable en implémentant un comportement de hurlement prédéfini.
 
 .. image:: img/py_9.gif
 

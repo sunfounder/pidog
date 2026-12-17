@@ -20,6 +20,10 @@ Dans la leçon précédente, nous avons essayé deux moteurs de synthèse vocale
 * **Piper** : un moteur TTS local qui fonctionne hors ligne sur Raspberry Pi.
 * **OpenAI TTS** : un service en ligne qui offre des voix très naturelles, proches de l'humain.
 
+.. note::
+
+   Piper TTS s'exécute sur l'appareil et consomme plus de CPU et de mémoire qu'espeak ou pico2wave. Sur Raspberry Pi Zero / Zero 2W, il peut être lent ou échouer ; utilisez plutôt EdgeTTS (en ligne) ou pico2wave / espeak (hors ligne). Voir :ref:`faq_pi_zero_piper` et :ref:`faq_edge_tts`.
+
 Avant de commencer
 ------------------
 

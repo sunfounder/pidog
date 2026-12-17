@@ -12,7 +12,7 @@
 
     👉 Prêt à explorer et à créer avec nous ? Cliquez sur [|link_sf_facebook|] et rejoignez-nous dès aujourd'hui !
 
-Assemble Videos
+Assemblage mécanique et installation
 ==============================================
 
 Before assembling the PiDog, please first verify that all parts and components have been included. If there are any missing or damaged components, please contact SunFounder immediately at service@sunfounder.com to resolve the issue as soon as possible.
@@ -23,9 +23,9 @@ Before assembling the PiDog, please first verify that all parts and components h
 
 
 
-**PiDog V2 Assembly Tutorial (Raspberry Pi 4/5)**
+**Tutoriel de montage de PiDog V2 (Raspberry Pi 3/4/5/Zero 2W)**
 
-This video will walk you through the complete assembly process of the PiDog **V2** version, which is compatible with Raspberry Pi 4 and Raspberry Pi 5.
+Cette vidéo vous guide dans le processus complet de montage de la version **V2** de PiDog, compatible avec Raspberry Pi 3, Raspberry Pi 4, Raspberry Pi 5 et Raspberry Pi Zero 2W.
 
 .. note::
 
@@ -47,7 +47,7 @@ In this tutorial, you will learn:
     <iframe width="700" height="500" src="https://www.youtube.com/embed/nF2B75uMxYI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 
-**PiDog V1 Assembly Tutorial (Raspberry Pi 4/3/1)**
+**Tutoriel de montage de PiDog V1 (Raspberry Pi 3B+/4B/Zero 2W)**
 
 This video will walk you through the process of assembling your **V1** robot from scratch.
 

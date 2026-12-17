@@ -12,10 +12,10 @@
 
     👉 Prêt à explorer et à créer avec nous ? Cliquez sur [|link_sf_facebook|] et rejoignez-nous dès aujourd'hui !
 
-11. Jouer avec PiDog en Utilisant le Clavier
-===============================================
+11. Contrôler PiDog avec le clavier
+====================================
 
-Dans cet exemple, nous utiliserons le clavier pour contrôler PiDog. Vous pouvez appuyer sur ces touches dans le terminal pour le faire agir.
+Dans cet exemple, nous utiliserons le clavier pour contrôler PiDog. Vous pouvez appuyer sur les touches suivantes dans le terminal pour exécuter les actions correspondantes.
 
 .. list-table:: 
     :widths: 25 50 25 50 25 50

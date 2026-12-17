@@ -15,7 +15,7 @@
 6. Être Soulevé
 ===================
 
-Essayez de soulever votre PiDog du sol, il aura l'impression de pouvoir voler et adoptera une pose de super-héros tout en s'exclamant de joie.
+Soulevez PiDog du sol. Lorsque l'IMU 6-DOF détecte un état d'apesanteur, PiDog exécute une séquence de poses prédéfinie avec une sortie audio.
 
 .. image:: img/py_6.gif
 
@@ -31,7 +31,7 @@ Essayez de soulever votre PiDog du sol, il aura l'impression de pouvoir voler et
     sudo python3 6_be_picked_up.py
 
 Après avoir lancé le programme, le module IMU 6-DOF calculera en permanence l'accélération dans la direction verticale.  
-Si PiDog est détecté dans un état d'apesanteur, il prendra une pose de super-héros et se réjouira.  
+Si PiDog est calculé comme étant dans un état d'apesanteur, il exécute la séquence de poses prédéfinie et joue l'audio associé.  
 Sinon, il considérera être sur un terrain plat et adoptera une posture debout.
 
 

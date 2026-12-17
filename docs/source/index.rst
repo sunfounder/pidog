@@ -12,14 +12,15 @@
 
     👉 Prêt à explorer et à créer avec nous ? Cliquez sur [|link_sf_facebook|] et rejoignez-nous dès aujourd'hui !
 
-SunFounder Raspberry Pi Robot - |link_Pi_Dog|
-=================================================
+SunFounder PiDog – AI Robotics Development Kit for Raspberry Pi
+================================================================
 
 * |link_PiDog|
 
 .. image:: img/pidog.jpg
     :width: 300
     :align: center
+    :alt: Kit de développement robotique et IA SunFounder PiDog
 
 Merci d'avoir choisi notre |link_Pi_Dog|.
 
@@ -36,44 +37,38 @@ Merci d'avoir choisi notre |link_Pi_Dog|.
 
     Veuillez cliquer sur les liens correspondants pour accéder au document dans la langue de votre choix.
 
-PiDog est un robot de compagnie équipé d'une structure en alliage d'aluminium. Il peut agir comme un animal de compagnie mécanique, montrer de l'affection et interagir avec vous.
+PiDog est un kit de développement robotique IA quadrupède programmable basé sur la plateforme Raspberry Pi, conçu pour les makers, développeurs, ingénieurs, enseignants et apprenants avancés en technologies âgés de 16 ans et plus.
 
-Il est équipé d'un module caméra, capable de réaliser des projets de reconnaissance de couleurs, de détection de visage et bien plus encore ;
-12 servos à engrenages métalliques lui permettent de marcher, de se tenir debout, de s'asseoir, de secouer la tête et d'adopter diverses postures ;
-Le module ultrasonique sur sa tête lui permet de détecter rapidement les obstacles devant lui ;
-Des capteurs tactiles spéciaux lui permettent de répondre à votre toucher ;
-La carte lumineuse située sur sa poitrine peut émettre des effets de lumière colorés, et grâce au haut-parleur intégré au robot HAT, PiDog peut exprimer des émotions telles que la joie et l'excitation.
-De plus, PiDog est également équipé d'un capteur de direction sonore et d'un module IMU à 6 DOF, permettant de créer des scénarios d'utilisation plus complexes et amusants.
+Doté d'une structure mécanique en alliage d'aluminium, de 12 servomoteurs à engrenages métalliques, d'une carte d'extension Robot HAT, d'un module caméra et de plusieurs capteurs, PiDog offre une plateforme extensible pour l'ingénierie robotique et le développement de systèmes embarqués.
 
-Si vous avez des questions, veuillez envoyer un e-mail à service@sunfounder.com et nous vous répondrons dans les plus brefs délais.
+Il est destiné au développement robotique, à l'éducation technique, à l'expérimentation en IA et aux applications d'ingénierie. Un ordinateur monocarte Raspberry Pi est requis et n'est pas inclus ; l'assemblage et la configuration logicielle sont nécessaires avant la mise en service.
 
-Le produit est proposé en deux versions : Standard et V2.
-
-
-**Version Standard**
-
-
-    .. image:: img/pidog_v1_box.png
-     :width: 500
-
-
-Conçue pour être compatible avec la plupart des modèles de Raspberry Pi, cette version offre l'ensemble des fonctionnalités du kit. Toutefois, ses servomoteurs et le Robot HAT ne sont pas compatibles avec le Raspberry Pi 5, ce qui rend la version standard inadaptée à ce modèle.
-
+Versions du produit
+-------------------
 
 **Version V2**
 
+.. figure:: img/pidog_v2_box.png
+    :width: 500
+    :align: center
+    :alt: Version V2 de PiDog - Kit de développement robotique et IA pour Raspberry Pi. Conçue pour les 16 ans et plus. Raspberry Pi non inclus.
 
-    .. image:: img/pidog_v2_box.png
-     :width: 500
+    Version V2 de PiDog. Conçue pour les 16 ans et plus. Raspberry Pi non inclus.
 
+Compatible avec Raspberry Pi 3/4/5 et Zero 2W.
 
-Cette version améliorée intègre un Robot HAT et une configuration de servomoteurs mis à jour, assurant la compatibilité avec les Raspberry Pi 3/4/5 et Zero 2W. Les améliorations permettent d'élargir les possibilités créatives sur Raspberry Pi 5 tout en conservant la compatibilité avec les modèles précédents.
+**Version Standard**
 
-Principales différences techniques :
+.. figure:: img/pidog_v1_box.png
+    :width: 500
+    :align: center
+    :alt: Version Standard de PiDog - Kit de développement robotique et IA pour Raspberry Pi. Conçue pour les 16 ans et plus. Raspberry Pi non inclus.
 
-* Évolution matérielle : la V2 repense les pilotes de servomoteurs et les circuits du HAT pour répondre aux exigences de tension GPIO du RPi5
-* Couverture des modèles : la version Standard prend en charge les RPi 3B+/4B/Zero 2W ; la V2 ajoute la compatibilité avec le RPi5
-* Gestion de l'alimentation : la V2 optimise la distribution d'énergie pour répondre aux besoins en courant plus élevés du RPi5
+    Version Standard de PiDog. Conçue pour les 16 ans et plus. Raspberry Pi non inclus.
+
+Compatible avec Raspberry Pi 3B+/4B et Zero 2W. Non compatible avec Raspberry Pi 5.
+
+Consultez :ref:`product_overview` pour l'utilisation prévue, les spécifications techniques détaillées, la configuration fournie et le flux de travail de développement.
 
 
 **Sommaire**
@@ -81,7 +76,7 @@ Principales différences techniques :
 .. toctree::
     :maxdepth: 2
 
-    About This Kit <self>
+    product_overview
     assemble_video
     python/play_with_python
     ai_interaction/ai_interaction

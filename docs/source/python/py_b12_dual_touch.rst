@@ -12,10 +12,10 @@
 
     👉 Prêt à explorer et à créer avec nous ? Cliquez sur [|link_sf_facebook|] et rejoignez-nous dès aujourd'hui !
 
-12. Caresser la tête du PiDog
-================================
+12. Entrée du double capteur tactile
+=====================================
 
-Le capteur tactile situé sur la tête de PiDog peut détecter la manière dont vous le touchez. Vous pouvez utiliser les fonctions suivantes pour exploiter ce module.
+Le capteur tactile situé sur la tête de PiDog détecte la position et la direction du toucher. Utilisez la fonction suivante pour lire son état.
 
 .. code-block:: python
 
@@ -23,7 +23,7 @@ Le capteur tactile situé sur la tête de PiDog peut détecter la manière dont 
 
 * Si vous touchez le module de la gauche vers la droite (de l'avant vers l'arrière par rapport à l'orientation de PiDog), il renverra ``"LS"``.
 * Si vous touchez le module de la droite vers la gauche, il renverra ``"RS"``.
-* Si vous touchez seulement le côté gauche du module, il renverra ``"L"``.
+* Si le côté gauche du module est touché, il renverra ``"L"``.
 * Si vous touchez seulement le côté droit du module, il renverra ``"R"``.
 * Si le module n'est pas touché, il renverra ``"N"``.
 

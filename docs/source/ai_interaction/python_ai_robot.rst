@@ -14,19 +14,30 @@
 
 .. _ai_voice_assistant_robot:
 
-20. Chien Assistant Vocal IA
-============================
+20. Développement d'un assistant vocal IA
+=========================================
 
-Cette leçon transforme votre Pidog en **chien assistant vocal alimenté par IA** 🐶.
-Le robot peut se réveiller à votre voix, comprendre ce que vous dites, répondre avec personnalité,
-et exprimer ses « émotions » à travers des mouvements, des gestes et des effets lumineux LED.
+Cette leçon montre comment intégrer un **assistant vocal IA** dans PiDog.
+Le robot peut répondre à des commandes vocales, traiter la parole avec le STT, générer des réponses avec un LLM, parler via la synthèse vocale,
+et exécuter des mouvements, des gestes et des effets lumineux LED programmables.
 
-Vous construirez un **compagnon robotique entièrement interactif** en utilisant :
+Dans ce projet, les utilisateurs développent une application robotique IA interactive en intégrant des grands modèles de langage, la reconnaissance vocale, la synthèse vocale et le contrôle programmable du mouvement robotique. L'application utilise :
 
 * **LLM** : Grand modèle de langage (p. ex., OpenAI GPT ou Doubao) pour une conversation naturelle.
 * **STT** : Reconnaissance vocale (Speech-to-Text).
 * **TTS** : Synthèse vocale (Text-to-Speech) pour des réponses vocales expressives.
 * **Capteurs + Actions** : Détection ultrasonique, vision par caméra (optionnelle), capteurs tactiles et mouvements expressifs intégrés.
+
+Interaction vocale IA et traitement des données
+------------------------------------------------
+
+Ce projet illustre l'intégration de la reconnaissance vocale, des grands modèles de langage, de la synthèse vocale et du contrôle des actions robotiques.
+
+Selon la configuration choisie, les entrées vocales, textuelles et d'images peuvent être traitées localement ou transmises à des services d'IA tiers.
+
+Les réponses d'IA générative peuvent varier et contenir des informations inexactes ou inappropriées. Il incombe aux utilisateurs de vérifier les pratiques de traitement des données du service d'IA sélectionné, de configurer correctement l'application et d'évaluer ses résultats avant tout déploiement.
+
+Ce projet est destiné au développement technique et à l'expérimentation par le groupe d'utilisateurs ciblé par le fabricant.
 
 ----
 
@@ -45,6 +56,10 @@ Vous devriez déjà avoir :
 * Un **microphone** et un **haut-parleur** fonctionnels sur votre Pidog.
 * Une **clé API valide** stockée dans ``secret.py``.
 * Une connexion réseau stable (une **connexion filaire** est recommandée pour une meilleure stabilité).
+
+.. note::
+
+   L'exemple utilise **Piper TTS** par défaut. Sur Raspberry Pi Zero / Zero 2W, Piper TTS peut être lent ou échouer en raison d'un CPU et d'une mémoire limités. Utilisez plutôt **EdgeTTS (en ligne)** ou **pico2wave / espeak (hors ligne)**. Voir :ref:`faq_pi_zero_piper` et :ref:`faq_edge_tts`.
 
 ----
 

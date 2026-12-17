@@ -12,10 +12,10 @@
 
    👉 Prêt à explorer et à créer avec nous ? Cliquez sur [|link_sf_facebook|] et rejoignez-nous dès aujourd'hui !
 
-12. Jouer avec PiDog via l'APP
-=================================
+12. Contrôler PiDog avec l'application
+=======================================
 
-Dans cette leçon, vous apprendrez à utiliser l'application **SunFounder Controller** pour contrôler votre PiDog. Cette approche rend le contrôle de votre chien robotique plus intuitif et interactif.
+Dans cette leçon, vous apprendrez à utiliser l'**application SunFounder Controller** pour contrôler PiDog à distance via une interface de contrôle personnalisable.
 
 .. raw:: html
 

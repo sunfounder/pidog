@@ -14,8 +14,8 @@
 
 .. _py_online_llm:
 
-18. Connexion aux LLM en Ligne
-================================
+18. Intégration de LLM en ligne
+===============================
 
 Dans cette leçon, nous allons apprendre à connecter votre Pidog (ou Raspberry Pi) à différents **grands modèles de langage (LLM) en ligne**.
 Chaque fournisseur nécessite une clé API et propose différents modèles parmi lesquels vous pouvez choisir.
@@ -37,6 +37,22 @@ Assurez-vous d'avoir terminé :
 
 * :ref:`install_all_modules` — Installez les modules ``robot-hat``, ``vilib``, ``pidog``, puis exécutez le script ``i2samp.sh``.
 
+
+Exigences relatives aux services d'IA tiers
+-------------------------------------------
+
+L'intégration de LLM en ligne nécessite que l'utilisateur configure un service d'IA tiers compatible.
+
+Selon le fournisseur choisi, les utilisateurs peuvent devoir :
+
+* Créer un compte auprès d'un service tiers.
+* Obtenir et configurer des identifiants API.
+* Sélectionner un modèle d'IA compatible.
+* Installer les dépendances logicielles requises.
+* Configurer la connectivité réseau.
+* Exécuter et tester l'application Python correspondante.
+
+Les utilisateurs doivent respecter les conditions d'utilisation applicables du fournisseur de services, les exigences d'âge, les politiques de confidentialité et les restrictions d'utilisation.
 
 OpenAI
 ----------

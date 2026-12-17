@@ -31,7 +31,7 @@ ainsi qu’une puce de pilotage moteur, un module audio I2S et un haut-parleur m
 Elle comprend également les GPIO directement accessibles depuis le Raspberry Pi.
 
 Un haut-parleur est également fourni,  
-permettant de diffuser de la musique de fond, des effets sonores ou d’implémenter des fonctions TTS afin de rendre votre projet plus interactif et attrayant.
+permettant de diffuser de la musique de fond et des effets sonores et d’implémenter des fonctions TTS.
 
 Elle accepte une alimentation de 7 à 12 V et dispose de 2 indicateurs de batterie, 1 indicateur de charge et 1 indicateur d’alimentation.  
 La carte est aussi équipée d’une LED utilisable par l’utilisateur et d’un bouton pour tester rapidement certaines fonctions.

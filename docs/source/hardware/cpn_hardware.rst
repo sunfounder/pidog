@@ -12,17 +12,20 @@
 
     👉 Prêt à explorer et à créer avec nous ? Cliquez sur [|link_sf_facebook|] et rejoignez-nous dès aujourd'hui !
 
-Matériel
-==================
+Architecture matérielle et spécifications techniques
+============================================================
 
 Lorsque vous écrivez du code, il se peut que vous ayez besoin de savoir comment chaque module fonctionne ou quel est le rôle de chaque pin. Consultez alors ce chapitre.
 
 Dans ce chapitre, vous trouverez une description de la fonction de chaque module, de ses paramètres techniques et de son principe de fonctionnement.
 
+PiDog utilise des servomoteurs numériques **SF006PRO**. Consultez :ref:`cpn_sf006pro_servo` pour la description et les paramètres du servomoteur, et :download:`Fiche technique du servomoteur SF006PRO <files/sf006pro-datasheet.pdf>` pour la spécification complète du fabricant.
+
 .. toctree::
     :maxdepth: 1
 
     cpn_robot_hat
+    ../_shared/component/cpn_servo_sf006pro
     ../_shared/component/cpn_camera_module
     cpn_sound_direction
     cpn_6dof_imu

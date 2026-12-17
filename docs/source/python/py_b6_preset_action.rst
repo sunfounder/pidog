@@ -50,7 +50,7 @@ Certaines actions fréquemment utilisées ont été préécrites dans la bibliot
 
 **Voici un exemple d'utilisation :**
 
-1. Faire dix pompes, puis s'asseoir au sol et faire le mignon.
+1. Exécuter dix cycles de pompes, passer à une posture assise et effectuer une séquence de mouvements expressifs prédéfinie.
 
 .. code-block:: python
 
@@ -65,7 +65,7 @@ Certaines actions fréquemment utilisées ont été préécrites dans la bibliot
         my_dog.do_action("push_up", step_count=10, speed=60)
         my_dog.wait_all_done()
         
-        # faire le mignon
+        # effectuer une séquence de mouvements expressifs
         my_dog.do_action("sit", speed=60)
         my_dog.do_action("wag_tail", step_count=100,speed=90)
         my_dog.do_action("tilting_head", step_count=5, speed=20)

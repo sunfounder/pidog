@@ -15,14 +15,14 @@
 4. Réaction
 ================
 
-Dans ce projet, PiDog interagit avec vous de manière amusante.
+Dans ce projet, PiDog traite les entrées du capteur de distance ultrasonique et du capteur tactile, puis exécute des réponses robotiques programmables.
 
 Si vous approchez la tête de PiDog par l'avant, il aboiera de manière vigilante.
 
 .. image:: img/py_4-2.gif
     :width: 430
 
-Mais si vous l'approchez par derrière et lui caressez la tête, il montrera des signes d'appréciation.
+Lorsque le capteur tactile est activé depuis l'arrière de la tête, PiDog exécute une réponse de mouvement prédéfinie. Cet exemple illustre le traitement des entrées du capteur tactile et le contrôle robotique piloté par événements.
 
 .. raw:: html
 

@@ -15,7 +15,7 @@
 9. Bande RGB de PiDog
 ==========================
 
-PiDog est équipé d'une bande lumineuse RGB sur son torse, qu'il utilise pour exprimer ses émotions.
+PiDog est équipé d'une bande lumineuse RGB sur son torse, qu'il utilise pour simuler des comportements expressifs.
 
 Vous pouvez utiliser la fonction suivante pour la contrôler :
 
