@@ -44,7 +44,7 @@ In this tutorial, you will learn:
 
 .. raw:: html
 
-    <iframe width="700" height="500" src="https://www.youtube.com/embed/nF2B75uMxYI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<iframe width="700" height="500" src="https://www.youtube.com/embed/sMSxk4Fh6K4?si=PUpFTsEK3Hvi72zv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
 **PiDog V1 Assembly Tutorial (Raspberry Pi 3B+/4B/Zero 2W)**
